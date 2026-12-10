@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 20 RV | Read the Bible Online"
+title: "Leviticus 20"
 linkTitle: "20"
-description: >
-  Read Leviticus 20 Online | And the LORD spake unto Moses, saying...
+description: "Leviticus 20 (RV): And the LORD spake unto Moses, saying..."
 weight: 20
 ---
 
