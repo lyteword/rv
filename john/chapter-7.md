@@ -1,8 +1,7 @@
 ---
-title: "John 7 RV | Read the Bible Online"
+title: "John 7"
 linkTitle: "7"
-description: >
-  Read John 7 Online | And after these things Jesus walked in Galilee: for he would not walk in Judaea, because the Jews sought to kill him...
+description: "John 7 (RV): And after these things Jesus walked in Galilee: for he would not walk in Judaea, because the Jews sought to kill him..."
 weight: 7
 ---
 

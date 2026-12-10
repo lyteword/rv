@@ -1,8 +1,7 @@
 ---
-title: "John 19 RV | Read the Bible Online"
+title: "John 19"
 linkTitle: "19"
-description: >
-  Read John 19 Online | Then Pilate therefore took Jesus, and scourged him...
+description: "John 19 (RV): Then Pilate therefore took Jesus, and scourged him..."
 weight: 19
 ---
 
