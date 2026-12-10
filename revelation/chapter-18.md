@@ -1,8 +1,7 @@
 ---
-title: "Revelation 18 RV | Read the Bible Online"
+title: "Revelation 18"
 linkTitle: "18"
-description: >
-  Read Revelation 18 Online | After these things I saw another angel coming down out of heaven, having great authority; and the earth was lightened with his glory...
+description: "Revelation 18 (RV): After these things I saw another angel coming down out of heaven, having great authority; and the earth was lightened with his glory..."
 weight: 18
 ---
 

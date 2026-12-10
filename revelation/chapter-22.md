@@ -1,8 +1,7 @@
 ---
-title: "Revelation 22 RV | Read the Bible Online"
+title: "Revelation 22"
 linkTitle: "22"
-description: >
-  Read Revelation 22 Online | And he shewed me a river of water of life, bright as crystal, proceeding out of the throne of God and of the Lamb...
+description: "Revelation 22 (RV): And he shewed me a river of water of life, bright as crystal, proceeding out of the throne of God and of the Lamb..."
 weight: 22
 ---
 
