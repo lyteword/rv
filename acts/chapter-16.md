@@ -1,8 +1,7 @@
 ---
-title: "Acts 16 RV | Read the Bible Online"
+title: "Acts 16"
 linkTitle: "16"
-description: >
-  Read Acts 16 Online | And he came also to Derbe and to Lystra: and behold, a certain disciple was there, named Timothy, the son of a Jewess which believed; but his father was a Greek...
+description: "Acts 16 (RV): And he came also to Derbe and to Lystra: and behold, a certain disciple was there, named Timothy, the son of a Jewess which believed; but his father was a Greek..."
 weight: 16
 ---
 

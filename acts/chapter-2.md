@@ -1,8 +1,7 @@
 ---
-title: "Acts 2 RV | Read the Bible Online"
+title: "Acts 2"
 linkTitle: "2"
-description: >
-  Read Acts 2 Online | And when the day of Pentecost was now come, they were all together in one place...
+description: "Acts 2 (RV): And when the day of Pentecost was now come, they were all together in one place..."
 weight: 2
 ---
 

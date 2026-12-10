@@ -1,8 +1,7 @@
 ---
-title: "Acts 1 RV | Read the Bible Online"
+title: "Acts 1"
 linkTitle: "1"
-description: >
-  Read Acts 1 Online | The former treatise I made, O Theophilus, concerning all that Jesus began both to do and to teach...
+description: "Acts 1 (RV): The former treatise I made, O Theophilus, concerning all that Jesus began both to do and to teach..."
 weight: 1
 ---
 

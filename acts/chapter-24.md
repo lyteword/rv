@@ -1,8 +1,7 @@
 ---
-title: "Acts 24 RV | Read the Bible Online"
+title: "Acts 24"
 linkTitle: "24"
-description: >
-  Read Acts 24 Online | And after five days the high priest Ananias came down with certain elders, and with an orator, one Tertullus; and they informed the governor against Paul...
+description: "Acts 24 (RV): And after five days the high priest Ananias came down with certain elders, and with an orator, one Tertullus; and they informed the governor against Paul..."
 weight: 24
 ---
 

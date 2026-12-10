@@ -1,8 +1,7 @@
 ---
-title: "Acts 11 RV | Read the Bible Online"
+title: "Acts 11"
 linkTitle: "11"
-description: >
-  Read Acts 11 Online | Now the apostles and the brethren that were in Judaea heard that the Gentiles also had received the word of God...
+description: "Acts 11 (RV): Now the apostles and the brethren that were in Judaea heard that the Gentiles also had received the word of God..."
 weight: 11
 ---
 
