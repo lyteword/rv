@@ -1,8 +1,7 @@
 ---
-title: "Exodus 31 RV | Read the Bible Online"
+title: "Exodus 31"
 linkTitle: "31"
-description: >
-  Read Exodus 31 Online | And the LORD spake unto Moses, saying...
+description: "Exodus 31 (RV): And the LORD spake unto Moses, saying..."
 weight: 31
 ---
 

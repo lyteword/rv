@@ -1,8 +1,7 @@
 ---
-title: "Exodus 2 RV | Read the Bible Online"
+title: "Exodus 2"
 linkTitle: "2"
-description: >
-  Read Exodus 2 Online | And there went a man of the house of Levi, and took to wife a daughter of Levi...
+description: "Exodus 2 (RV): And there went a man of the house of Levi, and took to wife a daughter of Levi..."
 weight: 2
 ---
 

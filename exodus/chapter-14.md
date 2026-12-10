@@ -1,8 +1,7 @@
 ---
-title: "Exodus 14 RV | Read the Bible Online"
+title: "Exodus 14"
 linkTitle: "14"
-description: >
-  Read Exodus 14 Online | And the LORD spake unto Moses, saying...
+description: "Exodus 14 (RV): And the LORD spake unto Moses, saying..."
 weight: 14
 ---
 

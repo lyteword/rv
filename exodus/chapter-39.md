@@ -1,8 +1,7 @@
 ---
-title: "Exodus 39 RV | Read the Bible Online"
+title: "Exodus 39"
 linkTitle: "39"
-description: >
-  Read Exodus 39 Online | And of the blue, and purple, and scarlet, they made finely wrought garments, for ministering in the holy place, and made the holy garments for Aaron; as the LORD commanded Moses...
+description: "Exodus 39 (RV): And of the blue, and purple, and scarlet, they made finely wrought garments, for ministering in the holy place, and made the holy garments for Aaron; as the LORD commanded Moses..."
 weight: 39
 ---
 

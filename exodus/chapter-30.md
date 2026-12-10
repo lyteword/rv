@@ -1,8 +1,7 @@
 ---
-title: "Exodus 30 RV | Read the Bible Online"
+title: "Exodus 30"
 linkTitle: "30"
-description: >
-  Read Exodus 30 Online | And thou shalt make an altar to burn incense upon: of acacia wood shalt thou make it...
+description: "Exodus 30 (RV): And thou shalt make an altar to burn incense upon: of acacia wood shalt thou make it..."
 weight: 30
 ---
 
