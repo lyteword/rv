@@ -1,8 +1,7 @@
 ---
-title: "Psalm 14 RV | Read the Bible Online"
+title: "Psalm 14"
 linkTitle: "14"
-description: >
-  Read Psalm 14 Online | For the Chief Musician. A Psalm of David. The fool hath said in his heart, There is no God. They are corrupt, they have done abominable works; there is none that doeth good...
+description: "Psalm 14 (RV): For the Chief Musician. A Psalm of David. The fool hath said in his heart, There is no God. They are corrupt, they have done abominable works; there is none that doeth good..."
 weight: 14
 ---
 

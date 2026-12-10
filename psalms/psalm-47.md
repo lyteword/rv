@@ -1,8 +1,7 @@
 ---
-title: "Psalm 47 RV | Read the Bible Online"
+title: "Psalm 47"
 linkTitle: "47"
-description: >
-  Read Psalm 47 Online | For the Chief Musician; a Psalm of the sons of Korah. O clap your hands, all ye peoples; shout unto God with the voice of triumph...
+description: "Psalm 47 (RV): For the Chief Musician; a Psalm of the sons of Korah. O clap your hands, all ye peoples; shout unto God with the voice of triumph..."
 weight: 47
 ---
 

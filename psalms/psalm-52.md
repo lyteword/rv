@@ -1,8 +1,7 @@
 ---
-title: "Psalm 52 RV | Read the Bible Online"
+title: "Psalm 52"
 linkTitle: "52"
-description: >
-  Read Psalm 52 Online | For the Chief Musician. Maschil of David: when Doeg the Edomite came and told Saul, and said unto him, David is come to the house of Ahimelech. Why boastest thou thyself in mischief, O mighty man? the mercy of God endureth continually...
+description: "Psalm 52 (RV): For the Chief Musician. Maschil of David: when Doeg the Edomite came and told Saul, and said unto him, David is come to the house of Ahimelech. Why boastest thou thyself in mischief, O mighty man? the mercy of God endureth continually..."
 weight: 52
 ---
 

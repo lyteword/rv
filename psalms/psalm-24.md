@@ -1,8 +1,7 @@
 ---
-title: "Psalm 24 RV | Read the Bible Online"
+title: "Psalm 24"
 linkTitle: "24"
-description: >
-  Read Psalm 24 Online | A Psalm of David. The earth is the LORD’S, and the fulness thereof; the world, and they that dwell therein...
+description: "Psalm 24 (RV): A Psalm of David. The earth is the LORD’S, and the fulness thereof; the world, and they that dwell therein..."
 weight: 24
 ---
 

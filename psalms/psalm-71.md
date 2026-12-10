@@ -1,8 +1,7 @@
 ---
-title: "Psalm 71 RV | Read the Bible Online"
+title: "Psalm 71"
 linkTitle: "71"
-description: >
-  Read Psalm 71 Online | In thee, O LORD, do I put my trust: let me never be ashamed...
+description: "Psalm 71 (RV): In thee, O LORD, do I put my trust: let me never be ashamed..."
 weight: 71
 ---
 

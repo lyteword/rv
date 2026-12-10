@@ -1,8 +1,7 @@
 ---
-title: "Psalm 44 RV | Read the Bible Online"
+title: "Psalm 44"
 linkTitle: "44"
-description: >
-  Read Psalm 44 Online | For the Chief Musician; a Psalm of the sons of Korah. Maschil. We have heard with our ears, O God, our fathers have told us, what work thou didst in their days, in the days of old...
+description: "Psalm 44 (RV): For the Chief Musician; a Psalm of the sons of Korah. Maschil. We have heard with our ears, O God, our fathers have told us, what work thou didst in their days, in the days of old..."
 weight: 44
 ---
 

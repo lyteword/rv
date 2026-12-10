@@ -1,8 +1,7 @@
 ---
-title: "Psalm 70 RV | Read the Bible Online"
+title: "Psalm 70"
 linkTitle: "70"
-description: >
-  Read Psalm 70 Online | For the Chief Musician. A Psalm of David; to bring to remembrance. Make haste, O God, to deliver me; make haste to help me, O LORD...
+description: "Psalm 70 (RV): For the Chief Musician. A Psalm of David; to bring to remembrance. Make haste, O God, to deliver me; make haste to help me, O LORD..."
 weight: 70
 ---
 

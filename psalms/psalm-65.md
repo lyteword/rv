@@ -1,8 +1,7 @@
 ---
-title: "Psalm 65 RV | Read the Bible Online"
+title: "Psalm 65"
 linkTitle: "65"
-description: >
-  Read Psalm 65 Online | For the Chief Musician. A Psalm. A Song of David. Praise waiteth for thee, O God, in Zion: and unto thee shall the vow be performed...
+description: "Psalm 65 (RV): For the Chief Musician. A Psalm. A Song of David. Praise waiteth for thee, O God, in Zion: and unto thee shall the vow be performed..."
 weight: 65
 ---
 

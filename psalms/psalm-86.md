@@ -1,8 +1,7 @@
 ---
-title: "Psalm 86 RV | Read the Bible Online"
+title: "Psalm 86"
 linkTitle: "86"
-description: >
-  Read Psalm 86 Online | A Prayer Of David. Bow down thine ear, O LORD, and answer me; for I am poor and needy...
+description: "Psalm 86 (RV): A Prayer Of David. Bow down thine ear, O LORD, and answer me; for I am poor and needy..."
 weight: 86
 ---
 

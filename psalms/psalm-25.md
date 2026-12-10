@@ -1,8 +1,7 @@
 ---
-title: "Psalm 25 RV | Read the Bible Online"
+title: "Psalm 25"
 linkTitle: "25"
-description: >
-  Read Psalm 25 Online | A Psalm of David. Unto thee, O LORD, do I lift up my soul...
+description: "Psalm 25 (RV): A Psalm of David. Unto thee, O LORD, do I lift up my soul..."
 weight: 25
 ---
 

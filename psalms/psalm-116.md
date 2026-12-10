@@ -1,8 +1,7 @@
 ---
-title: "Psalm 116 RV | Read the Bible Online"
+title: "Psalm 116"
 linkTitle: "116"
-description: >
-  Read Psalm 116 Online | I LOVE the LORD, because he hath heard my voice and my supplications...
+description: "Psalm 116 (RV): I LOVE the LORD, because he hath heard my voice and my supplications..."
 weight: 116
 ---
 

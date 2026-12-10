@@ -1,8 +1,7 @@
 ---
-title: "Psalm 123 RV | Read the Bible Online"
+title: "Psalm 123"
 linkTitle: "123"
-description: >
-  Read Psalm 123 Online | A Song of Ascents. Unto thee do I lift up mine eyes, O thou that sittest in the heavens...
+description: "Psalm 123 (RV): A Song of Ascents. Unto thee do I lift up mine eyes, O thou that sittest in the heavens..."
 weight: 123
 ---
 

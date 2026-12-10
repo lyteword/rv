@@ -1,8 +1,7 @@
 ---
-title: "Psalm 15 RV | Read the Bible Online"
+title: "Psalm 15"
 linkTitle: "15"
-description: >
-  Read Psalm 15 Online | A Psalm of David. LORD, who shall sojourn in thy tabernacle? who shall dwell in thy holy hill...
+description: "Psalm 15 (RV): A Psalm of David. LORD, who shall sojourn in thy tabernacle? who shall dwell in thy holy hill..."
 weight: 15
 ---
 

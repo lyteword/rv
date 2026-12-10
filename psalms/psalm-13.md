@@ -1,8 +1,7 @@
 ---
-title: "Psalm 13 RV | Read the Bible Online"
+title: "Psalm 13"
 linkTitle: "13"
-description: >
-  Read Psalm 13 Online | For the Chief Musician. A Psalm of David. How long, O LORD, wilt thou forget me for ever? how long wilt thou hide thy face from me...
+description: "Psalm 13 (RV): For the Chief Musician. A Psalm of David. How long, O LORD, wilt thou forget me for ever? how long wilt thou hide thy face from me..."
 weight: 13
 ---
 

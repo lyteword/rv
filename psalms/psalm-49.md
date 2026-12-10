@@ -1,8 +1,7 @@
 ---
-title: "Psalm 49 RV | Read the Bible Online"
+title: "Psalm 49"
 linkTitle: "49"
-description: >
-  Read Psalm 49 Online | For the Chief Musician; a Psalm of the sons of Korah. Hear this, all ye peoples; give ear, all ye inhabitants of the world...
+description: "Psalm 49 (RV): For the Chief Musician; a Psalm of the sons of Korah. Hear this, all ye peoples; give ear, all ye inhabitants of the world..."
 weight: 49
 ---
 

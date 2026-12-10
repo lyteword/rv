@@ -1,8 +1,7 @@
 ---
-title: "Psalm 107 RV | Read the Bible Online"
+title: "Psalm 107"
 linkTitle: "107"
-description: >
-  Read Psalm 107 Online | O GIVE thanks unto the LORD; for he is good: for his mercy endureth for ever...
+description: "Psalm 107 (RV): O GIVE thanks unto the LORD; for he is good: for his mercy endureth for ever..."
 weight: 107
 ---
 

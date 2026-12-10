@@ -1,8 +1,7 @@
 ---
-title: "Psalm 26 RV | Read the Bible Online"
+title: "Psalm 26"
 linkTitle: "26"
-description: >
-  Read Psalm 26 Online | A Psalm of David. Judge me, O LORD, for I have walked in mine integrity: I have trusted also in the LORD without wavering...
+description: "Psalm 26 (RV): A Psalm of David. Judge me, O LORD, for I have walked in mine integrity: I have trusted also in the LORD without wavering..."
 weight: 26
 ---
 

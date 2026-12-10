@@ -1,8 +1,7 @@
 ---
-title: "Psalm 73 RV | Read the Bible Online"
+title: "Psalm 73"
 linkTitle: "73"
-description: >
-  Read Psalm 73 Online | A Psalm of Asaph. Surely God is good to Israel, even to such as are pure in heart...
+description: "Psalm 73 (RV): A Psalm of Asaph. Surely God is good to Israel, even to such as are pure in heart..."
 weight: 73
 ---
 

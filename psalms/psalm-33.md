@@ -1,8 +1,7 @@
 ---
-title: "Psalm 33 RV | Read the Bible Online"
+title: "Psalm 33"
 linkTitle: "33"
-description: >
-  Read Psalm 33 Online | Rejoice in the LORD, O ye righteous: praise is comely for the upright...
+description: "Psalm 33 (RV): Rejoice in the LORD, O ye righteous: praise is comely for the upright..."
 weight: 33
 ---
 
