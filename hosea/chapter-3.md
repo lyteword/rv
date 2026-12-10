@@ -1,8 +1,7 @@
 ---
-title: "Hosea 3 RV | Read the Bible Online"
+title: "Hosea 3"
 linkTitle: "3"
-description: >
-  Read Hosea 3 Online | And the LORD said unto me, Go yet, love a woman beloved of her friend and an adulteress, even as the LORD loveth the children of Israel, though they turn unto other gods, and love cakes of raisins...
+description: "Hosea 3 (RV): And the LORD said unto me, Go yet, love a woman beloved of her friend and an adulteress, even as the LORD loveth the children of Israel, though they turn unto other gods, and love cakes of raisins..."
 weight: 3
 ---
 
