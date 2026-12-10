@@ -1,8 +1,7 @@
 ---
-title: "Joshua 20 RV | Read the Bible Online"
+title: "Joshua 20"
 linkTitle: "20"
-description: >
-  Read Joshua 20 Online | And the LORD spake unto Joshua, saying...
+description: "Joshua 20 (RV): And the LORD spake unto Joshua, saying..."
 weight: 20
 ---
 

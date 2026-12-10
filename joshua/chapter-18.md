@@ -1,8 +1,7 @@
 ---
-title: "Joshua 18 RV | Read the Bible Online"
+title: "Joshua 18"
 linkTitle: "18"
-description: >
-  Read Joshua 18 Online | And the whole congregation of the children of Israel assembled themselves together at Shiloh, and set up the tent of meeting there: and the land was subdued before them...
+description: "Joshua 18 (RV): And the whole congregation of the children of Israel assembled themselves together at Shiloh, and set up the tent of meeting there: and the land was subdued before them..."
 weight: 18
 ---
 
