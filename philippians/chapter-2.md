@@ -1,8 +1,7 @@
 ---
-title: "Philippians 2 RV | Read the Bible Online"
+title: "Philippians 2"
 linkTitle: "2"
-description: >
-  Read Philippians 2 Online | If there is therefore any comfort in Christ, if any consolation of love, if any fellowship of the Spirit, if any tender mercies and compassions...
+description: "Philippians 2 (RV): If there is therefore any comfort in Christ, if any consolation of love, if any fellowship of the Spirit, if any tender mercies and compassions..."
 weight: 2
 ---
 
