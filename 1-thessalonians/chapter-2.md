@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 2 RV | Read the Bible Online"
+title: "1 Thessalonians 2"
 linkTitle: "2"
-description: >
-  Read 1 Thessalonians 2 Online | For yourselves, brethren, know our entering in unto you, that it hath not been found vain...
+description: "1 Thessalonians 2 (RV): For yourselves, brethren, know our entering in unto you, that it hath not been found vain..."
 weight: 2
 ---
 

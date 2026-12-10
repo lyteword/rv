@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 5 RV | Read the Bible Online"
+title: "1 Thessalonians 5"
 linkTitle: "5"
-description: >
-  Read 1 Thessalonians 5 Online | But concerning the times and the seasons, brethren, ye have no need that aught be written unto you...
+description: "1 Thessalonians 5 (RV): But concerning the times and the seasons, brethren, ye have no need that aught be written unto you..."
 weight: 5
 ---
 
