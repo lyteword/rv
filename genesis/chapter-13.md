@@ -1,8 +1,7 @@
 ---
-title: "Genesis 13 RV | Read the Bible Online"
+title: "Genesis 13"
 linkTitle: "13"
-description: >
-  Read Genesis 13 Online | And Abram went up out of Egypt, he, and his wife, and all that he had, and Lot with him, into the South...
+description: "Genesis 13 (RV): And Abram went up out of Egypt, he, and his wife, and all that he had, and Lot with him, into the South..."
 weight: 13
 ---
 

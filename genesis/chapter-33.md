@@ -1,8 +1,7 @@
 ---
-title: "Genesis 33 RV | Read the Bible Online"
+title: "Genesis 33"
 linkTitle: "33"
-description: >
-  Read Genesis 33 Online | And Jacob lifted up his eyes, and looked, and, behold, Esau came, and with him four hundred men. And he divided the children unto Leah, and unto Rachel, and unto the two handmaids...
+description: "Genesis 33 (RV): And Jacob lifted up his eyes, and looked, and, behold, Esau came, and with him four hundred men. And he divided the children unto Leah, and unto Rachel, and unto the two handmaids..."
 weight: 33
 ---
 

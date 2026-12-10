@@ -1,8 +1,7 @@
 ---
-title: "Genesis 48 RV | Read the Bible Online"
+title: "Genesis 48"
 linkTitle: "48"
-description: >
-  Read Genesis 48 Online | And it came to pass after these things, that one said to Joseph, Behold, thy father is sick: and he took with him his two sons, Manasseh and Ephraim...
+description: "Genesis 48 (RV): And it came to pass after these things, that one said to Joseph, Behold, thy father is sick: and he took with him his two sons, Manasseh and Ephraim..."
 weight: 48
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 36 RV | Read the Bible Online"
+title: "Genesis 36"
 linkTitle: "36"
-description: >
-  Read Genesis 36 Online | Now these are the generations of Esau (the same is Edom)...
+description: "Genesis 36 (RV): Now these are the generations of Esau (the same is Edom)..."
 weight: 36
 ---
 
