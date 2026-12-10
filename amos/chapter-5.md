@@ -1,8 +1,7 @@
 ---
-title: "Amos 5 RV | Read the Bible Online"
+title: "Amos 5"
 linkTitle: "5"
-description: >
-  Read Amos 5 Online | Hear ye this word which I take up for a lamentation over you, O house of Israel...
+description: "Amos 5 (RV): Hear ye this word which I take up for a lamentation over you, O house of Israel..."
 weight: 5
 ---
 
