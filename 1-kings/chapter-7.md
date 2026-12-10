@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 7 RV | Read the Bible Online"
+title: "1 Kings 7"
 linkTitle: "7"
-description: >
-  Read 1 Kings 7 Online | And Solomon was building his own house thirteen years, and he finished all his house...
+description: "1 Kings 7 (RV): And Solomon was building his own house thirteen years, and he finished all his house..."
 weight: 7
 ---
 
