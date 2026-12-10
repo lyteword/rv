@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 5 RV | Read the Bible Online"
+title: "Hebrews 5"
 linkTitle: "5"
-description: >
-  Read Hebrews 5 Online | For every high priest, being taken from among men, is appointed for men in things pertaining to God, that he may offer both gifts and sacrifices for sins...
+description: "Hebrews 5 (RV): For every high priest, being taken from among men, is appointed for men in things pertaining to God, that he may offer both gifts and sacrifices for sins..."
 weight: 5
 ---
 

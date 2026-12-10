@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 1 RV | Read the Bible Online"
+title: "Hebrews 1"
 linkTitle: "1"
-description: >
-  Read Hebrews 1 Online | God, having of old time spoken unto the fathers in the prophets by divers portions and in divers manners...
+description: "Hebrews 1 (RV): God, having of old time spoken unto the fathers in the prophets by divers portions and in divers manners..."
 weight: 1
 ---
 

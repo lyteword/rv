@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 2 RV | Read the Bible Online"
+title: "Hebrews 2"
 linkTitle: "2"
-description: >
-  Read Hebrews 2 Online | Therefore we ought to give the more earnest heed to the things that were heard, lest haply we drift away from them...
+description: "Hebrews 2 (RV): Therefore we ought to give the more earnest heed to the things that were heard, lest haply we drift away from them..."
 weight: 2
 ---
 
