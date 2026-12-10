@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 1 RV | Read the Bible Online"
+title: "Ezekiel 1"
 linkTitle: "1"
-description: >
-  Read Ezekiel 1 Online | Now it came to pass in the thirtieth year, in the fourth month, in the fifth day of the month, as I was among the captives by the river Chebar, that the heavens were opened, and I saw visions of God...
+description: "Ezekiel 1 (RV): Now it came to pass in the thirtieth year, in the fourth month, in the fifth day of the month, as I was among the captives by the river Chebar, that the heavens were opened, and I saw visions of God..."
 weight: 1
 ---
 

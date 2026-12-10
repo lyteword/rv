@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 25 RV | Read the Bible Online"
+title: "Ezekiel 25"
 linkTitle: "25"
-description: >
-  Read Ezekiel 25 Online | And the word of the LORD came unto me, saying...
+description: "Ezekiel 25 (RV): And the word of the LORD came unto me, saying..."
 weight: 25
 ---
 

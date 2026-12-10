@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 41 RV | Read the Bible Online"
+title: "Ezekiel 41"
 linkTitle: "41"
-description: >
-  Read Ezekiel 41 Online | And he brought me to the temple, and measured the posts, six cubits broad on the one side, and six cubits broad on the other side, which was the breadth of the tabernacle...
+description: "Ezekiel 41 (RV): And he brought me to the temple, and measured the posts, six cubits broad on the one side, and six cubits broad on the other side, which was the breadth of the tabernacle..."
 weight: 41
 ---
 
