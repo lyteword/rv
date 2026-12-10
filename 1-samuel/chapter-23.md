@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 23 RV | Read the Bible Online"
+title: "1 Samuel 23"
 linkTitle: "23"
-description: >
-  Read 1 Samuel 23 Online | And they told David, saying, Behold, the Philistines are fighting against Keilah, and they rob the threshing-floors...
+description: "1 Samuel 23 (RV): And they told David, saying, Behold, the Philistines are fighting against Keilah, and they rob the threshing-floors..."
 weight: 23
 ---
 

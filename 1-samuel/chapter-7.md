@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 7 RV | Read the Bible Online"
+title: "1 Samuel 7"
 linkTitle: "7"
-description: >
-  Read 1 Samuel 7 Online | And the men of Kiriath-jearim came, and fetched up the ark of the LORD, and brought it into the house of Abinadab in the hill, and sanctified Eleazar his son to keep the ark of the LORD...
+description: "1 Samuel 7 (RV): And the men of Kiriath-jearim came, and fetched up the ark of the LORD, and brought it into the house of Abinadab in the hill, and sanctified Eleazar his son to keep the ark of the LORD..."
 weight: 7
 ---
 

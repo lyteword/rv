@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 12 RV | Read the Bible Online"
+title: "1 Samuel 12"
 linkTitle: "12"
-description: >
-  Read 1 Samuel 12 Online | And Samuel said unto all Israel, Behold, I have hearkened unto your voice in all that ye said unto me, and have made a king over you...
+description: "1 Samuel 12 (RV): And Samuel said unto all Israel, Behold, I have hearkened unto your voice in all that ye said unto me, and have made a king over you..."
 weight: 12
 ---
 

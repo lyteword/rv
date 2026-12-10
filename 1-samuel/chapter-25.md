@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 25 RV | Read the Bible Online"
+title: "1 Samuel 25"
 linkTitle: "25"
-description: >
-  Read 1 Samuel 25 Online | And Samuel died; and all Israel gathered themselves together, and lamented him, and buried him in his house at Ramah. And David arose, and went down to the wilderness of Paran...
+description: "1 Samuel 25 (RV): And Samuel died; and all Israel gathered themselves together, and lamented him, and buried him in his house at Ramah. And David arose, and went down to the wilderness of Paran..."
 weight: 25
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 10 RV | Read the Bible Online"
+title: "1 Samuel 10"
 linkTitle: "10"
-description: >
-  Read 1 Samuel 10 Online | Then Samuel took the vial of oil, and poured it upon his head, and kissed him, and said, Is it not that the LORD hath anointed thee to be prince over his inheritance...
+description: "1 Samuel 10 (RV): Then Samuel took the vial of oil, and poured it upon his head, and kissed him, and said, Is it not that the LORD hath anointed thee to be prince over his inheritance..."
 weight: 10
 ---
 
