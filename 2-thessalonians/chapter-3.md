@@ -1,8 +1,7 @@
 ---
-title: "2 Thessalonians 3 RV | Read the Bible Online"
+title: "2 Thessalonians 3"
 linkTitle: "3"
-description: >
-  Read 2 Thessalonians 3 Online | Finally, brethren, pray for us, that the word of the Lord may run and be glorified, even as also it is with you...
+description: "2 Thessalonians 3 (RV): Finally, brethren, pray for us, that the word of the Lord may run and be glorified, even as also it is with you..."
 weight: 3
 ---
 
