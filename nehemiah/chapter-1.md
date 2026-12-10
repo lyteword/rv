@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 1 RV | Read the Bible Online"
+title: "Nehemiah 1"
 linkTitle: "1"
-description: >
-  Read Nehemiah 1 Online | The words of Nehemiah the son of Hacaliah. Now it came to pass in the month Chislev, in the twentieth year, as I was in Shushan the palace...
+description: "Nehemiah 1 (RV): The words of Nehemiah the son of Hacaliah. Now it came to pass in the month Chislev, in the twentieth year, as I was in Shushan the palace..."
 weight: 1
 ---
 
