@@ -1,8 +1,7 @@
 ---
-title: "Ezra 4 RV | Read the Bible Online"
+title: "Ezra 4"
 linkTitle: "4"
-description: >
-  Read Ezra 4 Online | Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded a temple unto the LORD, the God of Israel...
+description: "Ezra 4 (RV): Now when the adversaries of Judah and Benjamin heard that the children of the captivity builded a temple unto the LORD, the God of Israel..."
 weight: 4
 ---
 

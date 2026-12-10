@@ -1,8 +1,7 @@
 ---
-title: "Ezra 5 RV | Read the Bible Online"
+title: "Ezra 5"
 linkTitle: "5"
-description: >
-  Read Ezra 5 Online | Now the prophets, Haggai the prophet, and Zechariah the son of Iddo, prophesied unto the Jews that were in Judah and Jerusalem; in the name of the God of Israel prophesied they unto them...
+description: "Ezra 5 (RV): Now the prophets, Haggai the prophet, and Zechariah the son of Iddo, prophesied unto the Jews that were in Judah and Jerusalem; in the name of the God of Israel prophesied they unto them..."
 weight: 5
 ---
 
