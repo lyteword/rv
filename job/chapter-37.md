@@ -1,8 +1,7 @@
 ---
-title: "Job 37 RV | Read the Bible Online"
+title: "Job 37"
 linkTitle: "37"
-description: >
-  Read Job 37 Online | At this also my heart trembleth, and is moved out of its place...
+description: "Job 37 (RV): At this also my heart trembleth, and is moved out of its place..."
 weight: 37
 ---
 

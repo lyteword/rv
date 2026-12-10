@@ -1,8 +1,7 @@
 ---
-title: "Job 33 RV | Read the Bible Online"
+title: "Job 33"
 linkTitle: "33"
-description: >
-  Read Job 33 Online | Howbeit, Job, I pray thee, hear my speech, and hearken to all my words...
+description: "Job 33 (RV): Howbeit, Job, I pray thee, hear my speech, and hearken to all my words..."
 weight: 33
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 34 RV | Read the Bible Online"
+title: "Job 34"
 linkTitle: "34"
-description: >
-  Read Job 34 Online | Moreover Elihu answered and said...
+description: "Job 34 (RV): Moreover Elihu answered and said..."
 weight: 34
 ---
 

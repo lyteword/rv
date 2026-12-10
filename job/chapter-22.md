@@ -1,8 +1,7 @@
 ---
-title: "Job 22 RV | Read the Bible Online"
+title: "Job 22"
 linkTitle: "22"
-description: >
-  Read Job 22 Online | Then answered Eliphaz the Temanite, and said...
+description: "Job 22 (RV): Then answered Eliphaz the Temanite, and said..."
 weight: 22
 ---
 
