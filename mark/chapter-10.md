@@ -1,8 +1,7 @@
 ---
-title: "Mark 10 RV | Read the Bible Online"
+title: "Mark 10"
 linkTitle: "10"
-description: >
-  Read Mark 10 Online | And he arose from thence, and cometh into the borders of Judaea and beyond Jordan: and multitudes come together unto him again; and, as he was wont, he taught them again...
+description: "Mark 10 (RV): And he arose from thence, and cometh into the borders of Judaea and beyond Jordan: and multitudes come together unto him again; and, as he was wont, he taught them again..."
 weight: 10
 ---
 

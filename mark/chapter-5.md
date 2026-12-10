@@ -1,8 +1,7 @@
 ---
-title: "Mark 5 RV | Read the Bible Online"
+title: "Mark 5"
 linkTitle: "5"
-description: >
-  Read Mark 5 Online | And they came to the other side of the sea, into the country of the Gerasenes...
+description: "Mark 5 (RV): And they came to the other side of the sea, into the country of the Gerasenes..."
 weight: 5
 ---
 

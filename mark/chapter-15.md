@@ -1,8 +1,7 @@
 ---
-title: "Mark 15 RV | Read the Bible Online"
+title: "Mark 15"
 linkTitle: "15"
-description: >
-  Read Mark 15 Online | And straightway in the morning the chief priests with the elders and scribes, and the whole council, held a consultation, and bound Jesus, and carried him away, and delivered him up to Pilate...
+description: "Mark 15 (RV): And straightway in the morning the chief priests with the elders and scribes, and the whole council, held a consultation, and bound Jesus, and carried him away, and delivered him up to Pilate..."
 weight: 15
 ---
 
