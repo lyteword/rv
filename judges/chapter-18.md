@@ -1,8 +1,7 @@
 ---
-title: "Judges 18 RV | Read the Bible Online"
+title: "Judges 18"
 linkTitle: "18"
-description: >
-  Read Judges 18 Online | In those days there was no king in Israel: and in those days the tribe of the Danites sought them an inheritance to dwell in; for unto that day their inheritance had not fallen unto them among the tribes of Israel...
+description: "Judges 18 (RV): In those days there was no king in Israel: and in those days the tribe of the Danites sought them an inheritance to dwell in; for unto that day their inheritance had not fallen unto them among the tribes of Israel..."
 weight: 18
 ---
 

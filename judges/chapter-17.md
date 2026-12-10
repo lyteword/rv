@@ -1,8 +1,7 @@
 ---
-title: "Judges 17 RV | Read the Bible Online"
+title: "Judges 17"
 linkTitle: "17"
-description: >
-  Read Judges 17 Online | And there was a man of the hill country of Ephraim, whose name was Micah...
+description: "Judges 17 (RV): And there was a man of the hill country of Ephraim, whose name was Micah..."
 weight: 17
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Judges 11 RV | Read the Bible Online"
+title: "Judges 11"
 linkTitle: "11"
-description: >
-  Read Judges 11 Online | Now Jephthah the Gileadite was a mighty man of valour, and he was the son of an harlot: and Gilead begat Jephthah...
+description: "Judges 11 (RV): Now Jephthah the Gileadite was a mighty man of valour, and he was the son of an harlot: and Gilead begat Jephthah..."
 weight: 11
 ---
 
