@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 17 RV | Read the Bible Online"
+title: "1 Chronicles 17"
 linkTitle: "17"
-description: >
-  Read 1 Chronicles 17 Online | And it came to pass, when David dwelt in his house, that David said to Nathan the prophet, Lo, I dwell in an house of cedar, but the ark of the covenant of the LORD dwelleth under curtains...
+description: "1 Chronicles 17 (RV): And it came to pass, when David dwelt in his house, that David said to Nathan the prophet, Lo, I dwell in an house of cedar, but the ark of the covenant of the LORD dwelleth under curtains..."
 weight: 17
 ---
 

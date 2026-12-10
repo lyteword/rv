@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 13 RV | Read the Bible Online"
+title: "1 Chronicles 13"
 linkTitle: "13"
-description: >
-  Read 1 Chronicles 13 Online | And David consulted with the captains of thousands and of hundreds, even with every leader...
+description: "1 Chronicles 13 (RV): And David consulted with the captains of thousands and of hundreds, even with every leader..."
 weight: 13
 ---
 

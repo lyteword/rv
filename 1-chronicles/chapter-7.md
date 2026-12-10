@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 7 RV | Read the Bible Online"
+title: "1 Chronicles 7"
 linkTitle: "7"
-description: >
-  Read 1 Chronicles 7 Online | And of the sons of Issachar; Tola, and Puah, Jashub, and Shimron, four...
+description: "1 Chronicles 7 (RV): And of the sons of Issachar; Tola, and Puah, Jashub, and Shimron, four..."
 weight: 7
 ---
 
