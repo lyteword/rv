@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 15 RV | Read the Bible Online"
+title: "Isaiah 15"
 linkTitle: "15"
-description: >
-  Read Isaiah 15 Online | The burden of Moab. For in a night Ar of Moab is laid waste, and brought to nought; for in a night Kir of Moab is laid waste, and brought to nought...
+description: "Isaiah 15 (RV): The burden of Moab. For in a night Ar of Moab is laid waste, and brought to nought; for in a night Kir of Moab is laid waste, and brought to nought..."
 weight: 15
 ---
 

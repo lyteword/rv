@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 51 RV | Read the Bible Online"
+title: "Isaiah 51"
 linkTitle: "51"
-description: >
-  Read Isaiah 51 Online | Hearken to me, ye that follow after righteousness, ye that seek the LORD: look unto the rock whence ye were hewn, and to the hole of the pit whence ye were digged...
+description: "Isaiah 51 (RV): Hearken to me, ye that follow after righteousness, ye that seek the LORD: look unto the rock whence ye were hewn, and to the hole of the pit whence ye were digged..."
 weight: 51
 ---
 

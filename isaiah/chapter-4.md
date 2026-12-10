@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 4 RV | Read the Bible Online"
+title: "Isaiah 4"
 linkTitle: "4"
-description: >
-  Read Isaiah 4 Online | And seven women shall take hold of one man in that day, saving, We will eat our own bread, and wear our own apparel: only let us be called by thy name; take thou away our reproach...
+description: "Isaiah 4 (RV): And seven women shall take hold of one man in that day, saving, We will eat our own bread, and wear our own apparel: only let us be called by thy name; take thou away our reproach..."
 weight: 4
 ---
 

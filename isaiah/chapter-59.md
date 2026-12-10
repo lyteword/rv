@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 59 RV | Read the Bible Online"
+title: "Isaiah 59"
 linkTitle: "59"
-description: >
-  Read Isaiah 59 Online | Behold, the LORD’S hand is not shortened, that it cannot save; neither his ear heavy, that it cannot hear...
+description: "Isaiah 59 (RV): Behold, the LORD’S hand is not shortened, that it cannot save; neither his ear heavy, that it cannot hear..."
 weight: 59
 ---
 

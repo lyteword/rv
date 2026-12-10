@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 58 RV | Read the Bible Online"
+title: "Isaiah 58"
 linkTitle: "58"
-description: >
-  Read Isaiah 58 Online | Cry aloud, spare not, lift up thy voice like a trumpet, and declare unto my people their transgression, and to the house of Jacob their sins...
+description: "Isaiah 58 (RV): Cry aloud, spare not, lift up thy voice like a trumpet, and declare unto my people their transgression, and to the house of Jacob their sins..."
 weight: 58
 ---
 

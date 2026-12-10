@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 29 RV | Read the Bible Online"
+title: "Isaiah 29"
 linkTitle: "29"
-description: >
-  Read Isaiah 29 Online | Ho Ariel, Ariel, the city where David encamped! add ye year to year; let the feasts come round...
+description: "Isaiah 29 (RV): Ho Ariel, Ariel, the city where David encamped! add ye year to year; let the feasts come round..."
 weight: 29
 ---
 

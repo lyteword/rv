@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 36 RV | Read the Bible Online"
+title: "Isaiah 36"
 linkTitle: "36"
-description: >
-  Read Isaiah 36 Online | Now it came to pass in the fourteenth year of king Hezekiah, that Sennacherib king of Assyria came up against all the fenced cities of Judah and took them...
+description: "Isaiah 36 (RV): Now it came to pass in the fourteenth year of king Hezekiah, that Sennacherib king of Assyria came up against all the fenced cities of Judah and took them..."
 weight: 36
 ---
 

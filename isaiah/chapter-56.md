@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 56 RV | Read the Bible Online"
+title: "Isaiah 56"
 linkTitle: "56"
-description: >
-  Read Isaiah 56 Online | Thus saith the LORD, Keep ye judgment, and do righteousness: for my salvation is near to come, and my righteousness to be revealed...
+description: "Isaiah 56 (RV): Thus saith the LORD, Keep ye judgment, and do righteousness: for my salvation is near to come, and my righteousness to be revealed..."
 weight: 56
 ---
 
