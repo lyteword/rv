@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 13 RV | Read the Bible Online"
+title: "2 Corinthians 13"
 linkTitle: "13"
-description: >
-  Read 2 Corinthians 13 Online | This is the third time I am coming to you. At the mouth of two witnesses or three shall every word be established...
+description: "2 Corinthians 13 (RV): This is the third time I am coming to you. At the mouth of two witnesses or three shall every word be established..."
 weight: 13
 ---
 

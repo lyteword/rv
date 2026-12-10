@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 4 RV | Read the Bible Online"
+title: "2 Corinthians 4"
 linkTitle: "4"
-description: >
-  Read 2 Corinthians 4 Online | Therefore seeing we have this ministry, even as we obtained mercy, we faint not...
+description: "2 Corinthians 4 (RV): Therefore seeing we have this ministry, even as we obtained mercy, we faint not..."
 weight: 4
 ---
 

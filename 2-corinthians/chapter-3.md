@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 3 RV | Read the Bible Online"
+title: "2 Corinthians 3"
 linkTitle: "3"
-description: >
-  Read 2 Corinthians 3 Online | Are we beginning again to commend ourselves? or need we, as do some, epistles of commendation to you or from you...
+description: "2 Corinthians 3 (RV): Are we beginning again to commend ourselves? or need we, as do some, epistles of commendation to you or from you..."
 weight: 3
 ---
 
