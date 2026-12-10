@@ -1,8 +1,7 @@
 ---
-title: "Esther 2 RV | Read the Bible Online"
+title: "Esther 2"
 linkTitle: "2"
-description: >
-  Read Esther 2 Online | After these things, when the wrath of king Ahasuerus was pacified, he remembered Vashti, and what she had done, and what was decreed against her...
+description: "Esther 2 (RV): After these things, when the wrath of king Ahasuerus was pacified, he remembered Vashti, and what she had done, and what was decreed against her..."
 weight: 2
 ---
 
