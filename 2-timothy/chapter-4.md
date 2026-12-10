@@ -1,8 +1,7 @@
 ---
-title: "2 Timothy 4 RV | Read the Bible Online"
+title: "2 Timothy 4"
 linkTitle: "4"
-description: >
-  Read 2 Timothy 4 Online | I charge thee in the sight of God, and of Christ Jesus, who shall judge the quick and the dead, and by his appearing and his kingdom...
+description: "2 Timothy 4 (RV): I charge thee in the sight of God, and of Christ Jesus, who shall judge the quick and the dead, and by his appearing and his kingdom..."
 weight: 4
 ---
 
