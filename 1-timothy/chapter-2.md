@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 2 RV | Read the Bible Online"
+title: "1 Timothy 2"
 linkTitle: "2"
-description: >
-  Read 1 Timothy 2 Online | I exhort therefore, first of all, that supplications, prayers, intercessions, thanksgivings, be made for all men...
+description: "1 Timothy 2 (RV): I exhort therefore, first of all, that supplications, prayers, intercessions, thanksgivings, be made for all men..."
 weight: 2
 ---
 
