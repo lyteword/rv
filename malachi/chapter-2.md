@@ -1,8 +1,7 @@
 ---
-title: "Malachi 2 RV | Read the Bible Online"
+title: "Malachi 2"
 linkTitle: "2"
-description: >
-  Read Malachi 2 Online | And now, O ye priests, this commandment is for you...
+description: "Malachi 2 (RV): And now, O ye priests, this commandment is for you..."
 weight: 2
 ---
 
