@@ -1,8 +1,7 @@
 ---
-title: "2 Peter 1 RV | Read the Bible Online"
+title: "2 Peter 1"
 linkTitle: "1"
-description: >
-  Read 2 Peter 1 Online | Simon Peter, a servant and apostle of Jesus Christ, to them that have obtained a like precious faith with us in the righteousness of our God and Saviour Jesus Christ...
+description: "2 Peter 1 (RV): Simon Peter, a servant and apostle of Jesus Christ, to them that have obtained a like precious faith with us in the righteousness of our God and Saviour Jesus Christ..."
 weight: 1
 ---
 
