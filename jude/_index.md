@@ -1,14 +1,8 @@
 ---
-title: "Jude RV | Read the Bible Online"
+title: "Jude"
 linkTitle: "Jude"
+description: "Read Jude in the Revised Version (RV)."
+group: "New Testament"
 weight: 65
-description: >
-  Read Jude from the English Revised Version (RV) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Jude
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< /cards >}}
