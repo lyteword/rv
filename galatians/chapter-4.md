@@ -1,8 +1,7 @@
 ---
-title: "Galatians 4 RV | Read the Bible Online"
+title: "Galatians 4"
 linkTitle: "4"
-description: >
-  Read Galatians 4 Online | But I say that so long as the heir is a child, he differeth nothing from a bondservant, though he is lord of all...
+description: "Galatians 4 (RV): But I say that so long as the heir is a child, he differeth nothing from a bondservant, though he is lord of all..."
 weight: 4
 ---
 

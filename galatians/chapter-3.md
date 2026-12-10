@@ -1,8 +1,7 @@
 ---
-title: "Galatians 3 RV | Read the Bible Online"
+title: "Galatians 3"
 linkTitle: "3"
-description: >
-  Read Galatians 3 Online | O foolish Galatians, who did bewitch you, before whose eyes Jesus Christ was openly set forth crucified...
+description: "Galatians 3 (RV): O foolish Galatians, who did bewitch you, before whose eyes Jesus Christ was openly set forth crucified..."
 weight: 3
 ---
 
