@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 8 RV | Read the Bible Online"
+title: "2 Samuel 8"
 linkTitle: "8"
-description: >
-  Read 2 Samuel 8 Online | And after this it came to pass, that David smote the Philistines, and subdued them: and David took the bridle of the mother city out of the hand of the Philistines...
+description: "2 Samuel 8 (RV): And after this it came to pass, that David smote the Philistines, and subdued them: and David took the bridle of the mother city out of the hand of the Philistines..."
 weight: 8
 ---
 
