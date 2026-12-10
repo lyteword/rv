@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 1 RV | Read the Bible Online"
+title: "Lamentations 1"
 linkTitle: "1"
-description: >
-  Read Lamentations 1 Online | How doth the city sit solitary, that was full of people! how is she become as a widow! she that was great among the nations, and princess among the provinces, how is she become tributary...
+description: "Lamentations 1 (RV): How doth the city sit solitary, that was full of people! how is she become as a widow! she that was great among the nations, and princess among the provinces, how is she become tributary..."
 weight: 1
 ---
 

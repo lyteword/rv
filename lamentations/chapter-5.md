@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 5 RV | Read the Bible Online"
+title: "Lamentations 5"
 linkTitle: "5"
-description: >
-  Read Lamentations 5 Online | Remember, O what is LORD, come upon us: behold, and see our reproach...
+description: "Lamentations 5 (RV): Remember, O what is LORD, come upon us: behold, and see our reproach..."
 weight: 5
 ---
 
