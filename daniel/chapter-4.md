@@ -1,8 +1,7 @@
 ---
-title: "Daniel 4 RV | Read the Bible Online"
+title: "Daniel 4"
 linkTitle: "4"
-description: >
-  Read Daniel 4 Online | Nebuchadnezzar the king, unto all the peoples, nations, and languages, that dwell in all the earth; peace be multiplied unto you...
+description: "Daniel 4 (RV): Nebuchadnezzar the king, unto all the peoples, nations, and languages, that dwell in all the earth; peace be multiplied unto you..."
 weight: 4
 ---
 
