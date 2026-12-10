@@ -1,8 +1,7 @@
 ---
-title: "Romans 15 RV | Read the Bible Online"
+title: "Romans 15"
 linkTitle: "15"
-description: >
-  Read Romans 15 Online | Now we that are strong ought to bear the infirmities of the weak, and not to please ourselves...
+description: "Romans 15 (RV): Now we that are strong ought to bear the infirmities of the weak, and not to please ourselves..."
 weight: 15
 ---
 
