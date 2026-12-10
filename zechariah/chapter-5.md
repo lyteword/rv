@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 5 RV | Read the Bible Online"
+title: "Zechariah 5"
 linkTitle: "5"
-description: >
-  Read Zechariah 5 Online | Then again I lifted up mine eyes, and saw, and behold, a flying roll...
+description: "Zechariah 5 (RV): Then again I lifted up mine eyes, and saw, and behold, a flying roll..."
 weight: 5
 ---
 

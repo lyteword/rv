@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 9 RV | Read the Bible Online"
+title: "Zechariah 9"
 linkTitle: "9"
-description: >
-  Read Zechariah 9 Online | The burden of the word of the LORD upon the land of Hadrach, and Damascus shall be its resting place: for the eye of man and of all the tribes of Israel is toward the LORD...
+description: "Zechariah 9 (RV): The burden of the word of the LORD upon the land of Hadrach, and Damascus shall be its resting place: for the eye of man and of all the tribes of Israel is toward the LORD..."
 weight: 9
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 3 RV | Read the Bible Online"
+title: "Zechariah 3"
 linkTitle: "3"
-description: >
-  Read Zechariah 3 Online | And he shewed me Joshua the high priest standing before the angel of the LORD, and Satan standing at his right hand to be his adversary...
+description: "Zechariah 3 (RV): And he shewed me Joshua the high priest standing before the angel of the LORD, and Satan standing at his right hand to be his adversary..."
 weight: 3
 ---
 
