@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 31 RV | Read the Bible Online"
+title: "Proverbs 31"
 linkTitle: "31"
-description: >
-  Read Proverbs 31 Online | The words of king Lemuel; the oracle which his mother taught him...
+description: "Proverbs 31 (RV): The words of king Lemuel; the oracle which his mother taught him..."
 weight: 31
 ---
 

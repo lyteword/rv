@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 20 RV | Read the Bible Online"
+title: "Proverbs 20"
 linkTitle: "20"
-description: >
-  Read Proverbs 20 Online | Wine is a mocker, strong drink a brawler; and whosoever erreth thereby is not wise...
+description: "Proverbs 20 (RV): Wine is a mocker, strong drink a brawler; and whosoever erreth thereby is not wise..."
 weight: 20
 ---
 
