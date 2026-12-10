@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 3 RV | Read the Bible Online"
+title: "2 Chronicles 3"
 linkTitle: "3"
-description: >
-  Read 2 Chronicles 3 Online | Then Solomon began to build the house of the LORD at Jerusalem in mount Moriah, where the LORD appeared unto David his father, which he made ready in the place that David had appointed, in the threshing-floor of Ornan the Jebusite...
+description: "2 Chronicles 3 (RV): Then Solomon began to build the house of the LORD at Jerusalem in mount Moriah, where the LORD appeared unto David his father, which he made ready in the place that David had appointed, in the threshing-floor of Ornan the Jebusite..."
 weight: 3
 ---
 

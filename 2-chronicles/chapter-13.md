@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 13 RV | Read the Bible Online"
+title: "2 Chronicles 13"
 linkTitle: "13"
-description: >
-  Read 2 Chronicles 13 Online | In the eighteenth year of king Jeroboam began Abijah to reign over Judah...
+description: "2 Chronicles 13 (RV): In the eighteenth year of king Jeroboam began Abijah to reign over Judah..."
 weight: 13
 ---
 
