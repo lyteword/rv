@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 2 RV | Read the Bible Online"
+title: "Ecclesiastes 2"
 linkTitle: "2"
-description: >
-  Read Ecclesiastes 2 Online | I SAID in mine heart, Go to now, I will prove thee with mirth; therefore enjoy pleasure: and, behold, this also was vanity...
+description: "Ecclesiastes 2 (RV): I SAID in mine heart, Go to now, I will prove thee with mirth; therefore enjoy pleasure: and, behold, this also was vanity..."
 weight: 2
 ---
 

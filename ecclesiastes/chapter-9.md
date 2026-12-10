@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 9 RV | Read the Bible Online"
+title: "Ecclesiastes 9"
 linkTitle: "9"
-description: >
-  Read Ecclesiastes 9 Online | For all this I laid to my heart, even to explore all this; that the righteous, and the wise, and their works, are in the hand of God: whether it be love or hatred, man knoweth it not; all is before them...
+description: "Ecclesiastes 9 (RV): For all this I laid to my heart, even to explore all this; that the righteous, and the wise, and their works, are in the hand of God: whether it be love or hatred, man knoweth it not; all is before them..."
 weight: 9
 ---
 
