@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 10 RV | Read the Bible Online"
+title: "Jeremiah 10"
 linkTitle: "10"
-description: >
-  Read Jeremiah 10 Online | Hear ye the word which the LORD speaketh unto you, O house of Israel...
+description: "Jeremiah 10 (RV): Hear ye the word which the LORD speaketh unto you, O house of Israel..."
 weight: 10
 ---
 

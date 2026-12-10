@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 11 RV | Read the Bible Online"
+title: "Jeremiah 11"
 linkTitle: "11"
-description: >
-  Read Jeremiah 11 Online | The word that came to Jeremiah from the LORD, saying...
+description: "Jeremiah 11 (RV): The word that came to Jeremiah from the LORD, saying..."
 weight: 11
 ---
 

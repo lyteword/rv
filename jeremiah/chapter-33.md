@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 33 RV | Read the Bible Online"
+title: "Jeremiah 33"
 linkTitle: "33"
-description: >
-  Read Jeremiah 33 Online | Moreover the word of the LORD came unto Jeremiah the second time, while he was yet shut up in the court of the guard, saying...
+description: "Jeremiah 33 (RV): Moreover the word of the LORD came unto Jeremiah the second time, while he was yet shut up in the court of the guard, saying..."
 weight: 33
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 50 RV | Read the Bible Online"
+title: "Jeremiah 50"
 linkTitle: "50"
-description: >
-  Read Jeremiah 50 Online | The word that the LORD spake concerning Babylon, concerning the land of the Chaldeans, by Jeremiah the prophet...
+description: "Jeremiah 50 (RV): The word that the LORD spake concerning Babylon, concerning the land of the Chaldeans, by Jeremiah the prophet..."
 weight: 50
 ---
 

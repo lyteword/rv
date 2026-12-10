@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 29 RV | Read the Bible Online"
+title: "Jeremiah 29"
 linkTitle: "29"
-description: >
-  Read Jeremiah 29 Online | Now these are the words of the letter that Jeremiah the prophet sent from Jerusalem unto the residue of the elders of the captivity, and to the priests, and to the prophets, and to all the people, whom Nebuchadnezzar had carried away captive from Jerusalem to Babylon...
+description: "Jeremiah 29 (RV): Now these are the words of the letter that Jeremiah the prophet sent from Jerusalem unto the residue of the elders of the captivity, and to the priests, and to the prophets, and to all the people, whom Nebuchadnezzar had carried away captive from Jerusalem to Babylon..."
 weight: 29
 ---
 

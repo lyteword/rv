@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 51 RV | Read the Bible Online"
+title: "Jeremiah 51"
 linkTitle: "51"
-description: >
-  Read Jeremiah 51 Online | Thus saith the LORD: Behold, I will raise up against Babylon, and against them that dwell in Lebkamai, a destroying wind...
+description: "Jeremiah 51 (RV): Thus saith the LORD: Behold, I will raise up against Babylon, and against them that dwell in Lebkamai, a destroying wind..."
 weight: 51
 ---
 
