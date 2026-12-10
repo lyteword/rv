@@ -1,8 +1,7 @@
 ---
-title: "Luke 19 RV | Read the Bible Online"
+title: "Luke 19"
 linkTitle: "19"
-description: >
-  Read Luke 19 Online | And he entered and was passing through Jericho...
+description: "Luke 19 (RV): And he entered and was passing through Jericho..."
 weight: 19
 ---
 

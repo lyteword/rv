@@ -1,8 +1,7 @@
 ---
-title: "Luke 22 RV | Read the Bible Online"
+title: "Luke 22"
 linkTitle: "22"
-description: >
-  Read Luke 22 Online | Now the feast of unleavened bread drew nigh, which is called the Passover...
+description: "Luke 22 (RV): Now the feast of unleavened bread drew nigh, which is called the Passover..."
 weight: 22
 ---
 
