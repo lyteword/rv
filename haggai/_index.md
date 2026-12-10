@@ -1,15 +1,8 @@
 ---
-title: "Haggai RV | Read the Bible Online"
+title: "Haggai"
 linkTitle: "Haggai"
+description: "Read Haggai in the Revised Version (RV)."
+group: "Old Testament"
 weight: 37
-description: >
-  Read Haggai from the English Revised Version (RV) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Haggai
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< /cards >}}
