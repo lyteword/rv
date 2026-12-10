@@ -1,8 +1,7 @@
 ---
-title: "Jonah 4 RV | Read the Bible Online"
+title: "Jonah 4"
 linkTitle: "4"
-description: >
-  Read Jonah 4 Online | But it displeased Jonah exceedingly, and he was angry...
+description: "Jonah 4 (RV): But it displeased Jonah exceedingly, and he was angry..."
 weight: 4
 ---
 
