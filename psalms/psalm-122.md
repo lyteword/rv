@@ -1,8 +1,7 @@
 ---
-title: "Psalm 122 RV | Read the Bible Online"
+title: "Psalm 122"
 linkTitle: "122"
-description: >
-  Read Psalm 122 Online | A Song of Ascents; of David. I was glad when they said unto me, Let us go unto the house of the LORD...
+description: "Psalm 122 (RV): A Song of Ascents; of David. I was glad when they said unto me, Let us go unto the house of the LORD..."
 weight: 122
 ---
 

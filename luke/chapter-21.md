@@ -1,8 +1,7 @@
 ---
-title: "Luke 21 RV | Read the Bible Online"
+title: "Luke 21"
 linkTitle: "21"
-description: >
-  Read Luke 21 Online | And he looked up, and saw the rich men that were casting their gifts into the treasury...
+description: "Luke 21 (RV): And he looked up, and saw the rich men that were casting their gifts into the treasury..."
 weight: 21
 ---
 

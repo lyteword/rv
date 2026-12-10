@@ -1,8 +1,7 @@
 ---
-title: "Numbers 28 RV | Read the Bible Online"
+title: "Numbers 28"
 linkTitle: "28"
-description: >
-  Read Numbers 28 Online | And the LORD spake unto Moses, saying...
+description: "Numbers 28 (RV): And the LORD spake unto Moses, saying..."
 weight: 28
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 22 RV | Read the Bible Online"
+title: "2 Samuel 22"
 linkTitle: "22"
-description: >
-  Read 2 Samuel 22 Online | And David spake unto the LORD the words of this song in the day that the LORD delivered him out of the hand of all his enemies, and out of the hand of Saul...
+description: "2 Samuel 22 (RV): And David spake unto the LORD the words of this song in the day that the LORD delivered him out of the hand of all his enemies, and out of the hand of Saul..."
 weight: 22
 ---
 

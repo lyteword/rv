@@ -1,8 +1,7 @@
 ---
-title: "Psalm 85 RV | Read the Bible Online"
+title: "Psalm 85"
 linkTitle: "85"
-description: >
-  Read Psalm 85 Online | For the Chief Musician. A Psalm of the sons of Korah. LORD, Thou hast been favourable unto thy land: thou hast brought back the captivity of Jacob...
+description: "Psalm 85 (RV): For the Chief Musician. A Psalm of the sons of Korah. LORD, Thou hast been favourable unto thy land: thou hast brought back the captivity of Jacob..."
 weight: 85
 ---
 

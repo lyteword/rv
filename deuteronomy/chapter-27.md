@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 27 RV | Read the Bible Online"
+title: "Deuteronomy 27"
 linkTitle: "27"
-description: >
-  Read Deuteronomy 27 Online | And Moses and the elders of Israel commanded the people, saying, Keep all the commandment which I command you this day...
+description: "Deuteronomy 27 (RV): And Moses and the elders of Israel commanded the people, saying, Keep all the commandment which I command you this day..."
 weight: 27
 ---
 

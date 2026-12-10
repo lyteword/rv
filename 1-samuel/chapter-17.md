@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 17 RV | Read the Bible Online"
+title: "1 Samuel 17"
 linkTitle: "17"
-description: >
-  Read 1 Samuel 17 Online | Now the Philistines gathered together their armies to battle, and they were gathered together at Socoh, which belongeth to Judah, and pitched between Socoh and Azekah, in Ephes-dammim...
+description: "1 Samuel 17 (RV): Now the Philistines gathered together their armies to battle, and they were gathered together at Socoh, which belongeth to Judah, and pitched between Socoh and Azekah, in Ephes-dammim..."
 weight: 17
 ---
 

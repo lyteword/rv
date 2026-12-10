@@ -1,8 +1,7 @@
 ---
-title: "Psalm 77 RV | Read the Bible Online"
+title: "Psalm 77"
 linkTitle: "77"
-description: >
-  Read Psalm 77 Online | For the Chief Musician; after the manner of Jeduthun. A Psalm of Asaph. I will cry unto God with my voice; even unto God with my voice, and he wilt give ear unto me...
+description: "Psalm 77 (RV): For the Chief Musician; after the manner of Jeduthun. A Psalm of Asaph. I will cry unto God with my voice; even unto God with my voice, and he wilt give ear unto me..."
 weight: 77
 ---
 

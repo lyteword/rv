@@ -1,8 +1,7 @@
 ---
-title: "Job 21 RV | Read the Bible Online"
+title: "Job 21"
 linkTitle: "21"
-description: >
-  Read Job 21 Online | Then Job answered and said...
+description: "Job 21 (RV): Then Job answered and said..."
 weight: 21
 ---
 

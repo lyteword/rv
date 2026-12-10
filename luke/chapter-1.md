@@ -1,8 +1,7 @@
 ---
-title: "Luke 1 RV | Read the Bible Online"
+title: "Luke 1"
 linkTitle: "1"
-description: >
-  Read Luke 1 Online | Forasmuch as many have taken in hand to draw up a narrative concerning those matters which have been fulfilled among us...
+description: "Luke 1 (RV): Forasmuch as many have taken in hand to draw up a narrative concerning those matters which have been fulfilled among us..."
 weight: 1
 ---
 

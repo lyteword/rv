@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 6 RV | Read the Bible Online"
+title: "Isaiah 6"
 linkTitle: "6"
-description: >
-  Read Isaiah 6 Online | In the year that king Uzziah died I saw the Lord sitting upon a throne, high and lifted up, and his train filled the temple...
+description: "Isaiah 6 (RV): In the year that king Uzziah died I saw the Lord sitting upon a throne, high and lifted up, and his train filled the temple..."
 weight: 6
 ---
 

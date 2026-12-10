@@ -1,8 +1,7 @@
 ---
-title: "Luke 7 RV | Read the Bible Online"
+title: "Luke 7"
 linkTitle: "7"
-description: >
-  Read Luke 7 Online | After he had ended all his sayings in the ears of the people, he entered into Capernaum...
+description: "Luke 7 (RV): After he had ended all his sayings in the ears of the people, he entered into Capernaum..."
 weight: 7
 ---
 

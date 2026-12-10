@@ -1,8 +1,7 @@
 ---
-title: "Job 13 RV | Read the Bible Online"
+title: "Job 13"
 linkTitle: "13"
-description: >
-  Read Job 13 Online | Lo, mine eye hath seen all this, mine ear hath heard and understood it...
+description: "Job 13 (RV): Lo, mine eye hath seen all this, mine ear hath heard and understood it..."
 weight: 13
 ---
 

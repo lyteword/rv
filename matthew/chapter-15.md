@@ -1,8 +1,7 @@
 ---
-title: "Matthew 15 RV | Read the Bible Online"
+title: "Matthew 15"
 linkTitle: "15"
-description: >
-  Read Matthew 15 Online | Then there come to Jesus from Jerusalem Pharisees and scribes, saying...
+description: "Matthew 15 (RV): Then there come to Jesus from Jerusalem Pharisees and scribes, saying..."
 weight: 15
 ---
 

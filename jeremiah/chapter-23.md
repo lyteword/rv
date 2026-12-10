@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 23 RV | Read the Bible Online"
+title: "Jeremiah 23"
 linkTitle: "23"
-description: >
-  Read Jeremiah 23 Online | Woe unto the shepherds that destroy and scatter the sheep of my pasture! saith the LORD...
+description: "Jeremiah 23 (RV): Woe unto the shepherds that destroy and scatter the sheep of my pasture! saith the LORD..."
 weight: 23
 ---
 

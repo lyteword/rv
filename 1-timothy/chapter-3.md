@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 3 RV | Read the Bible Online"
+title: "1 Timothy 3"
 linkTitle: "3"
-description: >
-  Read 1 Timothy 3 Online | Faithful is the saying, If a man seeketh the office of a bishop, he desireth a good work...
+description: "1 Timothy 3 (RV): Faithful is the saying, If a man seeketh the office of a bishop, he desireth a good work..."
 weight: 3
 ---
 

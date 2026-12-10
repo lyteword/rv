@@ -1,8 +1,7 @@
 ---
-title: "Romans 5 RV | Read the Bible Online"
+title: "Romans 5"
 linkTitle: "5"
-description: >
-  Read Romans 5 Online | Being therefore justified by faith, let us have peace with God through our Lord Jesus Christ...
+description: "Romans 5 (RV): Being therefore justified by faith, let us have peace with God through our Lord Jesus Christ..."
 weight: 5
 ---
 

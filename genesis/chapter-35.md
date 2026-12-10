@@ -1,8 +1,7 @@
 ---
-title: "Genesis 35 RV | Read the Bible Online"
+title: "Genesis 35"
 linkTitle: "35"
-description: >
-  Read Genesis 35 Online | And God said unto Jacob, Arise, go up to Beth-el, and dwell there: and make there an altar unto God, who appeared unto thee when thou fleddest from the face of Esau thy brother...
+description: "Genesis 35 (RV): And God said unto Jacob, Arise, go up to Beth-el, and dwell there: and make there an altar unto God, who appeared unto thee when thou fleddest from the face of Esau thy brother..."
 weight: 35
 ---
 

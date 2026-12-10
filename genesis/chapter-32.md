@@ -1,8 +1,7 @@
 ---
-title: "Genesis 32 RV | Read the Bible Online"
+title: "Genesis 32"
 linkTitle: "32"
-description: >
-  Read Genesis 32 Online | And Jacob went on his way, and the angels of God met him...
+description: "Genesis 32 (RV): And Jacob went on his way, and the angels of God met him..."
 weight: 32
 ---
 

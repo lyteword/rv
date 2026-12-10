@@ -1,8 +1,7 @@
 ---
-title: "Genesis 49 RV | Read the Bible Online"
+title: "Genesis 49"
 linkTitle: "49"
-description: >
-  Read Genesis 49 Online | And Jacob called unto his sons, and said: Gather yourselves together, that I may tell you that which shall befall you in the latter days...
+description: "Genesis 49 (RV): And Jacob called unto his sons, and said: Gather yourselves together, that I may tell you that which shall befall you in the latter days..."
 weight: 49
 ---
 

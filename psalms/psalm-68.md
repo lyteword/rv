@@ -1,8 +1,7 @@
 ---
-title: "Psalm 68 RV | Read the Bible Online"
+title: "Psalm 68"
 linkTitle: "68"
-description: >
-  Read Psalm 68 Online | For the Chief Musician. A Psalm of David, a Song. Let God arise, let his enemies be scattered; let them also that hate him flee before him...
+description: "Psalm 68 (RV): For the Chief Musician. A Psalm of David, a Song. Let God arise, let his enemies be scattered; let them also that hate him flee before him..."
 weight: 68
 ---
 

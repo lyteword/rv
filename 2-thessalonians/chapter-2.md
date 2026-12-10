@@ -1,8 +1,7 @@
 ---
-title: "2 Thessalonians 2 RV | Read the Bible Online"
+title: "2 Thessalonians 2"
 linkTitle: "2"
-description: >
-  Read 2 Thessalonians 2 Online | Now we beseech you, brethren, touching the coming of our Lord Jesus Christ, and our gathering together unto him...
+description: "2 Thessalonians 2 (RV): Now we beseech you, brethren, touching the coming of our Lord Jesus Christ, and our gathering together unto him..."
 weight: 2
 ---
 

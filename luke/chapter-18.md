@@ -1,8 +1,7 @@
 ---
-title: "Luke 18 RV | Read the Bible Online"
+title: "Luke 18"
 linkTitle: "18"
-description: >
-  Read Luke 18 Online | And he spake a parable unto them to the end that they ought always to pray, and not to faint...
+description: "Luke 18 (RV): And he spake a parable unto them to the end that they ought always to pray, and not to faint..."
 weight: 18
 ---
 

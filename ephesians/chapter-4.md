@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 4 RV | Read the Bible Online"
+title: "Ephesians 4"
 linkTitle: "4"
-description: >
-  Read Ephesians 4 Online | I therefore, the prisoner in the Lord, beseech you to walk worthily of the calling wherewith ye were called...
+description: "Ephesians 4 (RV): I therefore, the prisoner in the Lord, beseech you to walk worthily of the calling wherewith ye were called..."
 weight: 4
 ---
 

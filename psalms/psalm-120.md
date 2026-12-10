@@ -1,8 +1,7 @@
 ---
-title: "Psalm 120 RV | Read the Bible Online"
+title: "Psalm 120"
 linkTitle: "120"
-description: >
-  Read Psalm 120 Online | A Song of Ascents. In my distress I cried unto the LORD, and he answered me...
+description: "Psalm 120 (RV): A Song of Ascents. In my distress I cried unto the LORD, and he answered me..."
 weight: 120
 ---
 

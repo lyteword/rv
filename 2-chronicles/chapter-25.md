@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 25 RV | Read the Bible Online"
+title: "2 Chronicles 25"
 linkTitle: "25"
-description: >
-  Read 2 Chronicles 25 Online | Amaziah was twenty and five years old when he began to reign; and he reigned twenty and nine years in Jerusalem: and his mother’s name was Jehoaddan of Jerusalem...
+description: "2 Chronicles 25 (RV): Amaziah was twenty and five years old when he began to reign; and he reigned twenty and nine years in Jerusalem: and his mother’s name was Jehoaddan of Jerusalem..."
 weight: 25
 ---
 

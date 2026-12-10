@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 23 RV | Read the Bible Online"
+title: "2 Kings 23"
 linkTitle: "23"
-description: >
-  Read 2 Kings 23 Online | And the king sent, and they gathered unto him all the elders of Judah and of Jerusalem...
+description: "2 Kings 23 (RV): And the king sent, and they gathered unto him all the elders of Judah and of Jerusalem..."
 weight: 23
 ---
 

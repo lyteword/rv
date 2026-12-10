@@ -1,8 +1,7 @@
 ---
-title: "Amos 2 RV | Read the Bible Online"
+title: "Amos 2"
 linkTitle: "2"
-description: >
-  Read Amos 2 Online | Thus saith the LORD: For three transgressions of Moab, yea, for four, I will not turn away the punishment thereof; because he burned the bones of the king of Edom into lime...
+description: "Amos 2 (RV): Thus saith the LORD: For three transgressions of Moab, yea, for four, I will not turn away the punishment thereof; because he burned the bones of the king of Edom into lime..."
 weight: 2
 ---
 

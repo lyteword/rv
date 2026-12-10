@@ -1,8 +1,7 @@
 ---
-title: "Acts 19 RV | Read the Bible Online"
+title: "Acts 19"
 linkTitle: "19"
-description: >
-  Read Acts 19 Online | And it came to pass, that, while Apollos was at Corinth, Paul having passed through the upper country came to Ephesus, and found certain disciples...
+description: "Acts 19 (RV): And it came to pass, that, while Apollos was at Corinth, Paul having passed through the upper country came to Ephesus, and found certain disciples..."
 weight: 19
 ---
 

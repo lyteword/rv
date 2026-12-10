@@ -1,8 +1,7 @@
 ---
-title: "Genesis 3 RV | Read the Bible Online"
+title: "Genesis 3"
 linkTitle: "3"
-description: >
-  Read Genesis 3 Online | Now the serpent was more subtil than any beast of the field which the LORD God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of any tree of the garden...
+description: "Genesis 3 (RV): Now the serpent was more subtil than any beast of the field which the LORD God had made. And he said unto the woman, Yea, hath God said, Ye shall not eat of any tree of the garden..."
 weight: 3
 ---
 

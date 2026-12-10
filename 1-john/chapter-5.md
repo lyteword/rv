@@ -1,8 +1,7 @@
 ---
-title: "1 John 5 RV | Read the Bible Online"
+title: "1 John 5"
 linkTitle: "5"
-description: >
-  Read 1 John 5 Online | Whosoever believeth that Jesus is the Christ is begotten of God: and whosoever loveth him that begat loveth him also that is begotten of him...
+description: "1 John 5 (RV): Whosoever believeth that Jesus is the Christ is begotten of God: and whosoever loveth him that begat loveth him also that is begotten of him..."
 weight: 5
 ---
 

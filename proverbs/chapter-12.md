@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 12 RV | Read the Bible Online"
+title: "Proverbs 12"
 linkTitle: "12"
-description: >
-  Read Proverbs 12 Online | Whoso loveth correction loveth knowledge: but he that hateth reproof is brutish...
+description: "Proverbs 12 (RV): Whoso loveth correction loveth knowledge: but he that hateth reproof is brutish..."
 weight: 12
 ---
 

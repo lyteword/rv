@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 21 RV | Read the Bible Online"
+title: "Isaiah 21"
 linkTitle: "21"
-description: >
-  Read Isaiah 21 Online | The burden of the wilderness of the sea. As whirlwinds in the South sweep through, it cometh from the wilderness, from a terrible land...
+description: "Isaiah 21 (RV): The burden of the wilderness of the sea. As whirlwinds in the South sweep through, it cometh from the wilderness, from a terrible land..."
 weight: 21
 ---
 

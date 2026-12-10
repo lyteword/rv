@@ -1,8 +1,7 @@
 ---
-title: "Numbers 21 RV | Read the Bible Online"
+title: "Numbers 21"
 linkTitle: "21"
-description: >
-  Read Numbers 21 Online | And the Canaanite, the king of Arad, which dwelt in the South, heard tell that Israel came by the way of Atharim; and he fought against Israel, and took some of them captive...
+description: "Numbers 21 (RV): And the Canaanite, the king of Arad, which dwelt in the South, heard tell that Israel came by the way of Atharim; and he fought against Israel, and took some of them captive..."
 weight: 21
 ---
 

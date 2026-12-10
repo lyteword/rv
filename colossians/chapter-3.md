@@ -1,8 +1,7 @@
 ---
-title: "Colossians 3 RV | Read the Bible Online"
+title: "Colossians 3"
 linkTitle: "3"
-description: >
-  Read Colossians 3 Online | If then ye were raised together with Christ, seek the things that are above, where Christ is, seated on the right hand of God...
+description: "Colossians 3 (RV): If then ye were raised together with Christ, seek the things that are above, where Christ is, seated on the right hand of God..."
 weight: 3
 ---
 

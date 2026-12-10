@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 21 RV | Read the Bible Online"
+title: "1 Samuel 21"
 linkTitle: "21"
-description: >
-  Read 1 Samuel 21 Online | Then came David to Nob to Ahimelech the priest: and Ahimelech came to meet David trembling, and said unto him, Why art thou alone, and no man with thee...
+description: "1 Samuel 21 (RV): Then came David to Nob to Ahimelech the priest: and Ahimelech came to meet David trembling, and said unto him, Why art thou alone, and no man with thee..."
 weight: 21
 ---
 

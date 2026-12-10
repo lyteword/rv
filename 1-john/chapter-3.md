@@ -1,8 +1,7 @@
 ---
-title: "1 John 3 RV | Read the Bible Online"
+title: "1 John 3"
 linkTitle: "3"
-description: >
-  Read 1 John 3 Online | Behold what manner of love the Father hath bestowed upon us, that we should be called children of God: and such we are. For this cause the world knoweth us not, because it knew him not...
+description: "1 John 3 (RV): Behold what manner of love the Father hath bestowed upon us, that we should be called children of God: and such we are. For this cause the world knoweth us not, because it knew him not..."
 weight: 3
 ---
 

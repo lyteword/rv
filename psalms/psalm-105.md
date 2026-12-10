@@ -1,8 +1,7 @@
 ---
-title: "Psalm 105 RV | Read the Bible Online"
+title: "Psalm 105"
 linkTitle: "105"
-description: >
-  Read Psalm 105 Online | Give thanks unto the LORD, call upon his name; make known his doings among the peoples...
+description: "Psalm 105 (RV): Give thanks unto the LORD, call upon his name; make known his doings among the peoples..."
 weight: 105
 ---
 

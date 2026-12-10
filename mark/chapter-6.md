@@ -1,8 +1,7 @@
 ---
-title: "Mark 6 RV | Read the Bible Online"
+title: "Mark 6"
 linkTitle: "6"
-description: >
-  Read Mark 6 Online | And he went out from thence; and he cometh into his own country; and his disciples follow him...
+description: "Mark 6 (RV): And he went out from thence; and he cometh into his own country; and his disciples follow him..."
 weight: 6
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Luke 10 RV | Read the Bible Online"
+title: "Luke 10"
 linkTitle: "10"
-description: >
-  Read Luke 10 Online | Now after these things the Lord appointed seventy others, and sent them two and two before his face into every city and place, whither he himself was about to come...
+description: "Luke 10 (RV): Now after these things the Lord appointed seventy others, and sent them two and two before his face into every city and place, whither he himself was about to come..."
 weight: 10
 ---
 

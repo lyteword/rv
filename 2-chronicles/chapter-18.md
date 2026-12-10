@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 18 RV | Read the Bible Online"
+title: "2 Chronicles 18"
 linkTitle: "18"
-description: >
-  Read 2 Chronicles 18 Online | Now Jehoshaphat had riches and honour in abundance; and he joined affinity with Ahab...
+description: "2 Chronicles 18 (RV): Now Jehoshaphat had riches and honour in abundance; and he joined affinity with Ahab..."
 weight: 18
 ---
 

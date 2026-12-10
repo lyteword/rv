@@ -1,8 +1,7 @@
 ---
-title: "Esther 6 RV | Read the Bible Online"
+title: "Esther 6"
 linkTitle: "6"
-description: >
-  Read Esther 6 Online | On that night could not the king sleep; and he commanded to bring the book of records of the chronicles, and they were read before the king...
+description: "Esther 6 (RV): On that night could not the king sleep; and he commanded to bring the book of records of the chronicles, and they were read before the king..."
 weight: 6
 ---
 

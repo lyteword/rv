@@ -1,8 +1,7 @@
 ---
-title: "John 9 RV | Read the Bible Online"
+title: "John 9"
 linkTitle: "9"
-description: >
-  Read John 9 Online | And as he passed by, he saw a man blind from his birth...
+description: "John 9 (RV): And as he passed by, he saw a man blind from his birth..."
 weight: 9
 ---
 

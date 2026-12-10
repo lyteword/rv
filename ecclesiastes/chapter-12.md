@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 12 RV | Read the Bible Online"
+title: "Ecclesiastes 12"
 linkTitle: "12"
-description: >
-  Read Ecclesiastes 12 Online | Remember also thy Creator in the days of thy youth, or ever the evil days come, and the years draw nigh, when thou shalt say, I have no pleasure in them...
+description: "Ecclesiastes 12 (RV): Remember also thy Creator in the days of thy youth, or ever the evil days come, and the years draw nigh, when thou shalt say, I have no pleasure in them..."
 weight: 12
 ---
 

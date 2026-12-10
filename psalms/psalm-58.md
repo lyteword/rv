@@ -1,8 +1,7 @@
 ---
-title: "Psalm 58 RV | Read the Bible Online"
+title: "Psalm 58"
 linkTitle: "58"
-description: >
-  Read Psalm 58 Online | For the Chief Musician; set to Al-tashheth. A Psalm of David: Michtam. Do ye indeed in silence speak righteousness? do ye judge uprightly, O ye sons of men...
+description: "Psalm 58 (RV): For the Chief Musician; set to Al-tashheth. A Psalm of David: Michtam. Do ye indeed in silence speak righteousness? do ye judge uprightly, O ye sons of men..."
 weight: 58
 ---
 

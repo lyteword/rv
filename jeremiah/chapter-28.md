@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 28 RV | Read the Bible Online"
+title: "Jeremiah 28"
 linkTitle: "28"
-description: >
-  Read Jeremiah 28 Online | And it came to pass the same year, in the beginning of the reign of Zedekiah king of Judah, in the fourth year, in the fifth month, that Hananiah the son of Azzur the prophet, which was of Gibeon, spake unto me in the house of the LORD, in the presence of the priests and of all the people, saying...
+description: "Jeremiah 28 (RV): And it came to pass the same year, in the beginning of the reign of Zedekiah king of Judah, in the fourth year, in the fifth month, that Hananiah the son of Azzur the prophet, which was of Gibeon, spake unto me in the house of the LORD, in the presence of the priests and of all the people, saying..."
 weight: 28
 ---
 

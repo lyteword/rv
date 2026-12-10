@@ -1,8 +1,7 @@
 ---
-title: "Psalm 36 RV | Read the Bible Online"
+title: "Psalm 36"
 linkTitle: "36"
-description: >
-  Read Psalm 36 Online | For the Chief Musician. A Psalm of David the servant of the LORD. The transgression of the wicked saith within my heart, There is no fear of God before his eyes...
+description: "Psalm 36 (RV): For the Chief Musician. A Psalm of David the servant of the LORD. The transgression of the wicked saith within my heart, There is no fear of God before his eyes..."
 weight: 36
 ---
 

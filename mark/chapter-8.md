@@ -1,8 +1,7 @@
 ---
-title: "Mark 8 RV | Read the Bible Online"
+title: "Mark 8"
 linkTitle: "8"
-description: >
-  Read Mark 8 Online | In those days, when there was again a great multitude, and they had nothing to eat, he called unto him his disciples, and saith unto them...
+description: "Mark 8 (RV): In those days, when there was again a great multitude, and they had nothing to eat, he called unto him his disciples, and saith unto them..."
 weight: 8
 ---
 

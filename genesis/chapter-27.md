@@ -1,8 +1,7 @@
 ---
-title: "Genesis 27 RV | Read the Bible Online"
+title: "Genesis 27"
 linkTitle: "27"
-description: >
-  Read Genesis 27 Online | And it came to pass, that when Isaac was old, and his eyes were dim, so that he could not see, he called Esau his elder son, and said unto him, My son: and he said unto him, Here am I...
+description: "Genesis 27 (RV): And it came to pass, that when Isaac was old, and his eyes were dim, so that he could not see, he called Esau his elder son, and said unto him, My son: and he said unto him, Here am I..."
 weight: 27
 ---
 

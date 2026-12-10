@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 32 RV | Read the Bible Online"
+title: "Isaiah 32"
 linkTitle: "32"
-description: >
-  Read Isaiah 32 Online | Behold, a king shall reign in righteousness, and princes shall rule in judgment...
+description: "Isaiah 32 (RV): Behold, a king shall reign in righteousness, and princes shall rule in judgment..."
 weight: 32
 ---
 

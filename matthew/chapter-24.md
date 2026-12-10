@@ -1,8 +1,7 @@
 ---
-title: "Matthew 24 RV | Read the Bible Online"
+title: "Matthew 24"
 linkTitle: "24"
-description: >
-  Read Matthew 24 Online | And Jesus went out from the temple, and was going on his way; and his disciples came to him to shew him the buildings of the temple...
+description: "Matthew 24 (RV): And Jesus went out from the temple, and was going on his way; and his disciples came to him to shew him the buildings of the temple..."
 weight: 24
 ---
 

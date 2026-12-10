@@ -1,8 +1,7 @@
 ---
-title: "Acts 25 RV | Read the Bible Online"
+title: "Acts 25"
 linkTitle: "25"
-description: >
-  Read Acts 25 Online | Festus therefore, having come into the province, after three days went up to Jerusalem from Caesarea...
+description: "Acts 25 (RV): Festus therefore, having come into the province, after three days went up to Jerusalem from Caesarea..."
 weight: 25
 ---
 

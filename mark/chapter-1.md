@@ -1,8 +1,7 @@
 ---
-title: "Mark 1 RV | Read the Bible Online"
+title: "Mark 1"
 linkTitle: "1"
-description: >
-  Read Mark 1 Online | The beginning of the gospel of Jesus Christ, the Son of God...
+description: "Mark 1 (RV): The beginning of the gospel of Jesus Christ, the Son of God..."
 weight: 1
 ---
 

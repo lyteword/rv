@@ -1,8 +1,7 @@
 ---
-title: "Numbers 17 RV | Read the Bible Online"
+title: "Numbers 17"
 linkTitle: "17"
-description: >
-  Read Numbers 17 Online | And the LORD spake unto Moses, saying...
+description: "Numbers 17 (RV): And the LORD spake unto Moses, saying..."
 weight: 17
 ---
 

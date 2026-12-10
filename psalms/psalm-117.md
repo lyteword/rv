@@ -1,8 +1,7 @@
 ---
-title: "Psalm 117 RV | Read the Bible Online"
+title: "Psalm 117"
 linkTitle: "117"
-description: >
-  Read Psalm 117 Online | O PRAISE the LORD, all ye nations; laud him, all ye peoples...
+description: "Psalm 117 (RV): O PRAISE the LORD, all ye nations; laud him, all ye peoples..."
 weight: 117
 ---
 

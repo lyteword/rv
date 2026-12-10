@@ -1,8 +1,7 @@
 ---
-title: "Psalm 41 RV | Read the Bible Online"
+title: "Psalm 41"
 linkTitle: "41"
-description: >
-  Read Psalm 41 Online | For the Chief Musician. A Psalm of David. Blessed is he that considereth the poor: the LORD will deliver him in the day of evil...
+description: "Psalm 41 (RV): For the Chief Musician. A Psalm of David. Blessed is he that considereth the poor: the LORD will deliver him in the day of evil..."
 weight: 41
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 146 RV | Read the Bible Online"
+title: "Psalm 146"
 linkTitle: "146"
-description: >
-  Read Psalm 146 Online | Praise ye the LORD. Praise the LORD, O my soul...
+description: "Psalm 146 (RV): Praise ye the LORD. Praise the LORD, O my soul..."
 weight: 146
 ---
 

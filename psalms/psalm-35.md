@@ -1,8 +1,7 @@
 ---
-title: "Psalm 35 RV | Read the Bible Online"
+title: "Psalm 35"
 linkTitle: "35"
-description: >
-  Read Psalm 35 Online | A Psalm of David. Strive thou, O LORD, with them that strive with me: fight thou against them that fight against me...
+description: "Psalm 35 (RV): A Psalm of David. Strive thou, O LORD, with them that strive with me: fight thou against them that fight against me..."
 weight: 35
 ---
 

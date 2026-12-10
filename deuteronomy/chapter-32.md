@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 32 RV | Read the Bible Online"
+title: "Deuteronomy 32"
 linkTitle: "32"
-description: >
-  Read Deuteronomy 32 Online | Give ear, ye heavens, and I will speak; And let the earth hear the words of my mouth...
+description: "Deuteronomy 32 (RV): Give ear, ye heavens, and I will speak; And let the earth hear the words of my mouth..."
 weight: 32
 ---
 

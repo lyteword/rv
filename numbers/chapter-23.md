@@ -1,8 +1,7 @@
 ---
-title: "Numbers 23 RV | Read the Bible Online"
+title: "Numbers 23"
 linkTitle: "23"
-description: >
-  Read Numbers 23 Online | And Balaam said unto Balak, Build me here seven altars, and prepare me here seven bullocks and seven rams...
+description: "Numbers 23 (RV): And Balaam said unto Balak, Build me here seven altars, and prepare me here seven bullocks and seven rams..."
 weight: 23
 ---
 

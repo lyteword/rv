@@ -1,8 +1,7 @@
 ---
-title: "Psalm 142 RV | Read the Bible Online"
+title: "Psalm 142"
 linkTitle: "142"
-description: >
-  Read Psalm 142 Online | Maschil of David, when he was in the cave; a Prayer. I cry with my voice unto the LORD; with my voice unto the LORD do I make supplication...
+description: "Psalm 142 (RV): Maschil of David, when he was in the cave; a Prayer. I cry with my voice unto the LORD; with my voice unto the LORD do I make supplication..."
 weight: 142
 ---
 

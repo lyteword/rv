@@ -1,8 +1,7 @@
 ---
-title: "Romans 8 RV | Read the Bible Online"
+title: "Romans 8"
 linkTitle: "8"
-description: >
-  Read Romans 8 Online | There is therefore now no condemnation to them that are in Christ Jesus...
+description: "Romans 8 (RV): There is therefore now no condemnation to them that are in Christ Jesus..."
 weight: 8
 ---
 

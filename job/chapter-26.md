@@ -1,8 +1,7 @@
 ---
-title: "Job 26 RV | Read the Bible Online"
+title: "Job 26"
 linkTitle: "26"
-description: >
-  Read Job 26 Online | Then Job answered and said...
+description: "Job 26 (RV): Then Job answered and said..."
 weight: 26
 ---
 

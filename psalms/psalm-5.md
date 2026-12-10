@@ -1,8 +1,7 @@
 ---
-title: "Psalm 5 RV | Read the Bible Online"
+title: "Psalm 5"
 linkTitle: "5"
-description: >
-  Read Psalm 5 Online | For the Chief Musician; with the Nehiloth. A Psalm of David. Give ear to my words, O LORD, consider my meditation...
+description: "Psalm 5 (RV): For the Chief Musician; with the Nehiloth. A Psalm of David. Give ear to my words, O LORD, consider my meditation..."
 weight: 5
 ---
 

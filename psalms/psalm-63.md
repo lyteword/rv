@@ -1,8 +1,7 @@
 ---
-title: "Psalm 63 RV | Read the Bible Online"
+title: "Psalm 63"
 linkTitle: "63"
-description: >
-  Read Psalm 63 Online | A Psalm of David, when he was in the wilderness of Judah. O God, thou art my God; early will I seek thee: my soul thirsteth for thee, my flesh longeth for thee, in a dry and weary land, where no water is...
+description: "Psalm 63 (RV): A Psalm of David, when he was in the wilderness of Judah. O God, thou art my God; early will I seek thee: my soul thirsteth for thee, my flesh longeth for thee, in a dry and weary land, where no water is..."
 weight: 63
 ---
 

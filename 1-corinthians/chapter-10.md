@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 10 RV | Read the Bible Online"
+title: "1 Corinthians 10"
 linkTitle: "10"
-description: >
-  Read 1 Corinthians 10 Online | For I would not, brethren, have you ignorant, how that our fathers were all under the cloud, and all passed through the sea...
+description: "1 Corinthians 10 (RV): For I would not, brethren, have you ignorant, how that our fathers were all under the cloud, and all passed through the sea..."
 weight: 10
 ---
 

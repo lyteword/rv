@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 12 RV | Read the Bible Online"
+title: "2 Kings 12"
 linkTitle: "12"
-description: >
-  Read 2 Kings 12 Online | In the seventh year of Jehu began Jehoash to reign; and he reigned forty years in Jerusalem: and his mother’s name was Zibiah of Beer-sheba...
+description: "2 Kings 12 (RV): In the seventh year of Jehu began Jehoash to reign; and he reigned forty years in Jerusalem: and his mother’s name was Zibiah of Beer-sheba..."
 weight: 12
 ---
 

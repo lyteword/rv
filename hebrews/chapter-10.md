@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 10 RV | Read the Bible Online"
+title: "Hebrews 10"
 linkTitle: "10"
-description: >
-  Read Hebrews 10 Online | For the law having a shadow of the good things to come, not the very image of the things, they can never with the same sacrifices year by year, which they offer continually, make perfect them that draw nigh...
+description: "Hebrews 10 (RV): For the law having a shadow of the good things to come, not the very image of the things, they can never with the same sacrifices year by year, which they offer continually, make perfect them that draw nigh..."
 weight: 10
 ---
 

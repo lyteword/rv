@@ -1,8 +1,7 @@
 ---
-title: "Psalm 108 RV | Read the Bible Online"
+title: "Psalm 108"
 linkTitle: "108"
-description: >
-  Read Psalm 108 Online | A Song, a Psalm Of David. My heart is fixed, O God; I will sing, yea, I will sing praises, even with my glory...
+description: "Psalm 108 (RV): A Song, a Psalm Of David. My heart is fixed, O God; I will sing, yea, I will sing praises, even with my glory..."
 weight: 108
 ---
 

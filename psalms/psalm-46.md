@@ -1,8 +1,7 @@
 ---
-title: "Psalm 46 RV | Read the Bible Online"
+title: "Psalm 46"
 linkTitle: "46"
-description: >
-  Read Psalm 46 Online | For the Chief Musician: a Psalm of the sons of Korah; set to Alamoth. A Song. God is our refuge and strength, a very present help in trouble...
+description: "Psalm 46 (RV): For the Chief Musician: a Psalm of the sons of Korah; set to Alamoth. A Song. God is our refuge and strength, a very present help in trouble..."
 weight: 46
 ---
 

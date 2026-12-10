@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 29 RV | Read the Bible Online"
+title: "1 Chronicles 29"
 linkTitle: "29"
-description: >
-  Read 1 Chronicles 29 Online | And David the king said unto all the congregation, Solomon my son, whom alone God hath chosen, is yet young and tender, and the work is great: for the palace is not for man, but for the LORD God...
+description: "1 Chronicles 29 (RV): And David the king said unto all the congregation, Solomon my son, whom alone God hath chosen, is yet young and tender, and the work is great: for the palace is not for man, but for the LORD God..."
 weight: 29
 ---
 

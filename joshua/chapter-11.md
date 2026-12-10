@@ -1,8 +1,7 @@
 ---
-title: "Joshua 11 RV | Read the Bible Online"
+title: "Joshua 11"
 linkTitle: "11"
-description: >
-  Read Joshua 11 Online | And it came to pass, when Jabin king of Hazor heard thereof, that he sent to Jobab king of Madon, and to the king of Shimron, and to the king of Achshaph...
+description: "Joshua 11 (RV): And it came to pass, when Jabin king of Hazor heard thereof, that he sent to Jobab king of Madon, and to the king of Shimron, and to the king of Achshaph..."
 weight: 11
 ---
 

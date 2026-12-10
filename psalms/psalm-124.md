@@ -1,8 +1,7 @@
 ---
-title: "Psalm 124 RV | Read the Bible Online"
+title: "Psalm 124"
 linkTitle: "124"
-description: >
-  Read Psalm 124 Online | A Song of Ascents; of David. If it had not been the LORD who was on our side, let Israel now say...
+description: "Psalm 124 (RV): A Song of Ascents; of David. If it had not been the LORD who was on our side, let Israel now say..."
 weight: 124
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 23 RV | Read the Bible Online"
+title: "Genesis 23"
 linkTitle: "23"
-description: >
-  Read Genesis 23 Online | And the life of Sarah was an hundred and seven and twenty years: these were the years of the life of Sarah...
+description: "Genesis 23 (RV): And the life of Sarah was an hundred and seven and twenty years: these were the years of the life of Sarah..."
 weight: 23
 ---
 

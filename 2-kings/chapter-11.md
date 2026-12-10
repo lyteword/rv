@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 11 RV | Read the Bible Online"
+title: "2 Kings 11"
 linkTitle: "11"
-description: >
-  Read 2 Kings 11 Online | Now when Athaliah the mother of Ahaziah saw that her son was dead, she arose and destroyed all the seed royal...
+description: "2 Kings 11 (RV): Now when Athaliah the mother of Ahaziah saw that her son was dead, she arose and destroyed all the seed royal..."
 weight: 11
 ---
 

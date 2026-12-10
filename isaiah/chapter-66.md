@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 66 RV | Read the Bible Online"
+title: "Isaiah 66"
 linkTitle: "66"
-description: >
-  Read Isaiah 66 Online | Thus saith the LORD; The heaven is my throne, and the earth is my footstool: what manner of house will ye build unto me? and what place shall be my rest...
+description: "Isaiah 66 (RV): Thus saith the LORD; The heaven is my throne, and the earth is my footstool: what manner of house will ye build unto me? and what place shall be my rest..."
 weight: 66
 ---
 

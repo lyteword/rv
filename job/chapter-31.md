@@ -1,8 +1,7 @@
 ---
-title: "Job 31 RV | Read the Bible Online"
+title: "Job 31"
 linkTitle: "31"
-description: >
-  Read Job 31 Online | I MADE a covenant with mine eyes; how then should I look upon a maid...
+description: "Job 31 (RV): I MADE a covenant with mine eyes; how then should I look upon a maid..."
 weight: 31
 ---
 

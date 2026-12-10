@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 1 RV | Read the Bible Online"
+title: "1 Chronicles 1"
 linkTitle: "1"
-description: >
-  Read 1 Chronicles 1 Online | Adam, Seth, Enosh...
+description: "1 Chronicles 1 (RV): Adam, Seth, Enosh..."
 weight: 1
 ---
 

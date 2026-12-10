@@ -1,8 +1,7 @@
 ---
-title: "Revelation 16 RV | Read the Bible Online"
+title: "Revelation 16"
 linkTitle: "16"
-description: >
-  Read Revelation 16 Online | And I heard a great voice out of the temple, saying to the seven angels, Go ye, and pour out the seven bowls of the wrath of God into the earth...
+description: "Revelation 16 (RV): And I heard a great voice out of the temple, saying to the seven angels, Go ye, and pour out the seven bowls of the wrath of God into the earth..."
 weight: 16
 ---
 

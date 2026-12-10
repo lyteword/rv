@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 8 RV | Read the Bible Online"
+title: "2 Corinthians 8"
 linkTitle: "8"
-description: >
-  Read 2 Corinthians 8 Online | Moreover, brethren, we make known to you the grace of God which hath been given in the churches of Macedonia...
+description: "2 Corinthians 8 (RV): Moreover, brethren, we make known to you the grace of God which hath been given in the churches of Macedonia..."
 weight: 8
 ---
 

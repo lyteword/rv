@@ -1,8 +1,7 @@
 ---
-title: "Acts 27 RV | Read the Bible Online"
+title: "Acts 27"
 linkTitle: "27"
-description: >
-  Read Acts 27 Online | And when it was determined that we should sail for Italy, they delivered Paul and certain other prisoners to a centurion named Julius, of the Augustan band...
+description: "Acts 27 (RV): And when it was determined that we should sail for Italy, they delivered Paul and certain other prisoners to a centurion named Julius, of the Augustan band..."
 weight: 27
 ---
 

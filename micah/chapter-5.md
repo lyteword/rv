@@ -1,8 +1,7 @@
 ---
-title: "Micah 5 RV | Read the Bible Online"
+title: "Micah 5"
 linkTitle: "5"
-description: >
-  Read Micah 5 Online | Now shalt thou gather thyself in troops, O daughter of troops: he hath laid siege against us: they shall smite the judge of Israel with a rod upon the cheek...
+description: "Micah 5 (RV): Now shalt thou gather thyself in troops, O daughter of troops: he hath laid siege against us: they shall smite the judge of Israel with a rod upon the cheek..."
 weight: 5
 ---
 

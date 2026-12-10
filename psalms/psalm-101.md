@@ -1,8 +1,7 @@
 ---
-title: "Psalm 101 RV | Read the Bible Online"
+title: "Psalm 101"
 linkTitle: "101"
-description: >
-  Read Psalm 101 Online | A Psalm of David. I will sing of mercy and judgment: unto thee, O LORD, will I sing praises...
+description: "Psalm 101 (RV): A Psalm of David. I will sing of mercy and judgment: unto thee, O LORD, will I sing praises..."
 weight: 101
 ---
 

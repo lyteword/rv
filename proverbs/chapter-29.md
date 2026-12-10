@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 29 RV | Read the Bible Online"
+title: "Proverbs 29"
 linkTitle: "29"
-description: >
-  Read Proverbs 29 Online | He that being often reproved hardeneth his neck shall suddenly be broken, and that without remedy...
+description: "Proverbs 29 (RV): He that being often reproved hardeneth his neck shall suddenly be broken, and that without remedy..."
 weight: 29
 ---
 

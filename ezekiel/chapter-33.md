@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 33 RV | Read the Bible Online"
+title: "Ezekiel 33"
 linkTitle: "33"
-description: >
-  Read Ezekiel 33 Online | And the word of the LORD came unto me, saying...
+description: "Ezekiel 33 (RV): And the word of the LORD came unto me, saying..."
 weight: 33
 ---
 

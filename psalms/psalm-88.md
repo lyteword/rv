@@ -1,8 +1,7 @@
 ---
-title: "Psalm 88 RV | Read the Bible Online"
+title: "Psalm 88"
 linkTitle: "88"
-description: >
-  Read Psalm 88 Online | A Song, a Psalm of the sons of Korah; for the Chief Musician; set to Mahalath Leannoth. Maschil of Heman the Ezrahite. O LORD, the God of my salvation, I have cried day and night before thee...
+description: "Psalm 88 (RV): A Song, a Psalm of the sons of Korah; for the Chief Musician; set to Mahalath Leannoth. Maschil of Heman the Ezrahite. O LORD, the God of my salvation, I have cried day and night before thee..."
 weight: 88
 ---
 

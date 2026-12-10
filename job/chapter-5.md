@@ -1,8 +1,7 @@
 ---
-title: "Job 5 RV | Read the Bible Online"
+title: "Job 5"
 linkTitle: "5"
-description: >
-  Read Job 5 Online | Call now; is there any that will answer thee? and to which of the holy ones wilt thou turn...
+description: "Job 5 (RV): Call now; is there any that will answer thee? and to which of the holy ones wilt thou turn..."
 weight: 5
 ---
 

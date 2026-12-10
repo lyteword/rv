@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 26 RV | Read the Bible Online"
+title: "1 Samuel 26"
 linkTitle: "26"
-description: >
-  Read 1 Samuel 26 Online | And the Ziphites came unto Saul to Gibeah, saying, Doth not David hide himself in the hill of Hachilah, which is before the desert...
+description: "1 Samuel 26 (RV): And the Ziphites came unto Saul to Gibeah, saying, Doth not David hide himself in the hill of Hachilah, which is before the desert..."
 weight: 26
 ---
 

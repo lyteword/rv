@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 13 RV | Read the Bible Online"
+title: "Hebrews 13"
 linkTitle: "13"
-description: >
-  Read Hebrews 13 Online | Let love of the brethren continue...
+description: "Hebrews 13 (RV): Let love of the brethren continue..."
 weight: 13
 ---
 

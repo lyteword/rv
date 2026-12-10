@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 6 RV | Read the Bible Online"
+title: "2 Chronicles 6"
 linkTitle: "6"
-description: >
-  Read 2 Chronicles 6 Online | Then spake Solomon, The LORD hath said that he would dwell in the thick darkness...
+description: "2 Chronicles 6 (RV): Then spake Solomon, The LORD hath said that he would dwell in the thick darkness..."
 weight: 6
 ---
 

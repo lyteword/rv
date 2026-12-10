@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 3 RV | Read the Bible Online"
+title: "1 Corinthians 3"
 linkTitle: "3"
-description: >
-  Read 1 Corinthians 3 Online | And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, as unto babes in Christ...
+description: "1 Corinthians 3 (RV): And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, as unto babes in Christ..."
 weight: 3
 ---
 

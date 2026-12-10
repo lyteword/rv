@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 11 RV | Read the Bible Online"
+title: "Hebrews 11"
 linkTitle: "11"
-description: >
-  Read Hebrews 11 Online | Now faith is the assurance of things hoped for, the proving of things not seen...
+description: "Hebrews 11 (RV): Now faith is the assurance of things hoped for, the proving of things not seen..."
 weight: 11
 ---
 

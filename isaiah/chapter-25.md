@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 25 RV | Read the Bible Online"
+title: "Isaiah 25"
 linkTitle: "25"
-description: >
-  Read Isaiah 25 Online | O LORD, thou art my God; I will exalt thee, I will praise thy name; for thou hast done wonderful things, even counsels of old, in faithfulness and truth...
+description: "Isaiah 25 (RV): O LORD, thou art my God; I will exalt thee, I will praise thy name; for thou hast done wonderful things, even counsels of old, in faithfulness and truth..."
 weight: 25
 ---
 

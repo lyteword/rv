@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 7 RV | Read the Bible Online"
+title: "2 Samuel 7"
 linkTitle: "7"
-description: >
-  Read 2 Samuel 7 Online | And it came to pass, when the king dwelt in his house, and the LORD had given him rest from all his enemies round about...
+description: "2 Samuel 7 (RV): And it came to pass, when the king dwelt in his house, and the LORD had given him rest from all his enemies round about..."
 weight: 7
 ---
 

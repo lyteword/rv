@@ -1,8 +1,7 @@
 ---
-title: "Psalm 37 RV | Read the Bible Online"
+title: "Psalm 37"
 linkTitle: "37"
-description: >
-  Read Psalm 37 Online | A Psalm of David. Fret not thyself because of evil-doers, neither be thou envious against them that work unrighteousness...
+description: "Psalm 37 (RV): A Psalm of David. Fret not thyself because of evil-doers, neither be thou envious against them that work unrighteousness..."
 weight: 37
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Acts 28 RV | Read the Bible Online"
+title: "Acts 28"
 linkTitle: "28"
-description: >
-  Read Acts 28 Online | And when we were escaped, then we knew that the island was called Melita...
+description: "Acts 28 (RV): And when we were escaped, then we knew that the island was called Melita..."
 weight: 28
 ---
 

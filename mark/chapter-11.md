@@ -1,8 +1,7 @@
 ---
-title: "Mark 11 RV | Read the Bible Online"
+title: "Mark 11"
 linkTitle: "11"
-description: >
-  Read Mark 11 Online | And when they draw nigh unto Jerusalem, unto Bethphage and Bethany, at the mount of Olives, he sendeth two of his disciples...
+description: "Mark 11 (RV): And when they draw nigh unto Jerusalem, unto Bethphage and Bethany, at the mount of Olives, he sendeth two of his disciples..."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Luke 16 RV | Read the Bible Online"
+title: "Luke 16"
 linkTitle: "16"
-description: >
-  Read Luke 16 Online | And he said also unto the disciples, There was a certain rich man, which had a steward; and the same was accused unto him that he was wasting his goods...
+description: "Luke 16 (RV): And he said also unto the disciples, There was a certain rich man, which had a steward; and the same was accused unto him that he was wasting his goods..."
 weight: 16
 ---
 

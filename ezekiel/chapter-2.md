@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 2 RV | Read the Bible Online"
+title: "Ezekiel 2"
 linkTitle: "2"
-description: >
-  Read Ezekiel 2 Online | And he said unto me, Son of man, stand upon thy feet, and I will speak with thee...
+description: "Ezekiel 2 (RV): And he said unto me, Son of man, stand upon thy feet, and I will speak with thee..."
 weight: 2
 ---
 

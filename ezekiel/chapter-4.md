@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 4 RV | Read the Bible Online"
+title: "Ezekiel 4"
 linkTitle: "4"
-description: >
-  Read Ezekiel 4 Online | Thou also, son of man, take thee a tile, and lay it before thee, and pourtray upon it a city, even Jerusalem...
+description: "Ezekiel 4 (RV): Thou also, son of man, take thee a tile, and lay it before thee, and pourtray upon it a city, even Jerusalem..."
 weight: 4
 ---
 

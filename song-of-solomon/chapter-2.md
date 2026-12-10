@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 2 RV | Read the Bible Online"
+title: "Song of Solomon 2"
 linkTitle: "2"
-description: >
-  Read Song Of Solomon 2 Online | I AM a rose of Sharon, a lily of the valleys...
+description: "Song of Solomon 2 (RV): I AM a rose of Sharon, a lily of the valleys..."
 weight: 2
 ---
 

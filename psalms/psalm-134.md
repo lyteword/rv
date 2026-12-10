@@ -1,8 +1,7 @@
 ---
-title: "Psalm 134 RV | Read the Bible Online"
+title: "Psalm 134"
 linkTitle: "134"
-description: >
-  Read Psalm 134 Online | A Song of Ascents. Behold, bless ye the LORD, all ye servants of the LORD, which by night stand in the house of the LORD...
+description: "Psalm 134 (RV): A Song of Ascents. Behold, bless ye the LORD, all ye servants of the LORD, which by night stand in the house of the LORD..."
 weight: 134
 ---
 

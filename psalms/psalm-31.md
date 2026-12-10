@@ -1,8 +1,7 @@
 ---
-title: "Psalm 31 RV | Read the Bible Online"
+title: "Psalm 31"
 linkTitle: "31"
-description: >
-  Read Psalm 31 Online | For the Chief Musician. A Psalm of David. In thee, O LORD, do I put my trust; let me never be ashamed: deliver me in thy righteousness...
+description: "Psalm 31 (RV): For the Chief Musician. A Psalm of David. In thee, O LORD, do I put my trust; let me never be ashamed: deliver me in thy righteousness..."
 weight: 31
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 11 RV | Read the Bible Online"
+title: "Nehemiah 11"
 linkTitle: "11"
-description: >
-  Read Nehemiah 11 Online | And the princes of the people dwelt in Jerusalem: the rest of the people also cast lots, to bring one of ten to dwell in Jerusalem the holy city, and nine parts in the other cities...
+description: "Nehemiah 11 (RV): And the princes of the people dwelt in Jerusalem: the rest of the people also cast lots, to bring one of ten to dwell in Jerusalem the holy city, and nine parts in the other cities..."
 weight: 11
 ---
 

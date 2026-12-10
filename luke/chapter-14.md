@@ -1,8 +1,7 @@
 ---
-title: "Luke 14 RV | Read the Bible Online"
+title: "Luke 14"
 linkTitle: "14"
-description: >
-  Read Luke 14 Online | And it came to pass, when he went into the house of one of the rulers of the Pharisees on a sabbath to eat bread, that they were watching him...
+description: "Luke 14 (RV): And it came to pass, when he went into the house of one of the rulers of the Pharisees on a sabbath to eat bread, that they were watching him..."
 weight: 14
 ---
 

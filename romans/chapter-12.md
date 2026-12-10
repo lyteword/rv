@@ -1,8 +1,7 @@
 ---
-title: "Romans 12 RV | Read the Bible Online"
+title: "Romans 12"
 linkTitle: "12"
-description: >
-  Read Romans 12 Online | I beseech you therefore, brethren, by the mercies of God, to present your bodies a living sacrifice, holy, acceptable to God, which is your reasonable service...
+description: "Romans 12 (RV): I beseech you therefore, brethren, by the mercies of God, to present your bodies a living sacrifice, holy, acceptable to God, which is your reasonable service..."
 weight: 12
 ---
 

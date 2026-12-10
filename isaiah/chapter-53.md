@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 53 RV | Read the Bible Online"
+title: "Isaiah 53"
 linkTitle: "53"
-description: >
-  Read Isaiah 53 Online | Who hath believed our report? and to whom hath the arm of the LORD been revealed...
+description: "Isaiah 53 (RV): Who hath believed our report? and to whom hath the arm of the LORD been revealed..."
 weight: 53
 ---
 

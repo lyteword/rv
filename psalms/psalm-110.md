@@ -1,8 +1,7 @@
 ---
-title: "Psalm 110 RV | Read the Bible Online"
+title: "Psalm 110"
 linkTitle: "110"
-description: >
-  Read Psalm 110 Online | A Psalm of David. The LORD saith unto my lord, Sit thou at my right hand, until I make thine enemies thy footstool...
+description: "Psalm 110 (RV): A Psalm of David. The LORD saith unto my lord, Sit thou at my right hand, until I make thine enemies thy footstool..."
 weight: 110
 ---
 

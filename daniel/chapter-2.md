@@ -1,8 +1,7 @@
 ---
-title: "Daniel 2 RV | Read the Bible Online"
+title: "Daniel 2"
 linkTitle: "2"
-description: >
-  Read Daniel 2 Online | And in the second year of the reign of Nebuchadnezzar Nebuchadnezzar dreamed dreams; and his spirit was troubled, and his sleep brake from him...
+description: "Daniel 2 (RV): And in the second year of the reign of Nebuchadnezzar Nebuchadnezzar dreamed dreams; and his spirit was troubled, and his sleep brake from him..."
 weight: 2
 ---
 

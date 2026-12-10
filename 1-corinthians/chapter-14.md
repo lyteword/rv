@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 14 RV | Read the Bible Online"
+title: "1 Corinthians 14"
 linkTitle: "14"
-description: >
-  Read 1 Corinthians 14 Online | Follow after love; yet desire earnestly spiritual gifts, but rather that ye may prophesy...
+description: "1 Corinthians 14 (RV): Follow after love; yet desire earnestly spiritual gifts, but rather that ye may prophesy..."
 weight: 14
 ---
 

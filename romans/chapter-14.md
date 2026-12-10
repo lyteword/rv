@@ -1,8 +1,7 @@
 ---
-title: "Romans 14 RV | Read the Bible Online"
+title: "Romans 14"
 linkTitle: "14"
-description: >
-  Read Romans 14 Online | But him that is weak in faith receive ye, yet not to doubtful disputations...
+description: "Romans 14 (RV): But him that is weak in faith receive ye, yet not to doubtful disputations..."
 weight: 14
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 40 RV | Read the Bible Online"
+title: "Ezekiel 40"
 linkTitle: "40"
-description: >
-  Read Ezekiel 40 Online | In the five and twentieth year of our captivity, in the beginning of the year, in the tenth day of the month, in the fourteenth year after that the city was smitten, in the selfsame day, the hand of the LORD was upon me, and he brought me thither...
+description: "Ezekiel 40 (RV): In the five and twentieth year of our captivity, in the beginning of the year, in the tenth day of the month, in the fourteenth year after that the city was smitten, in the selfsame day, the hand of the LORD was upon me, and he brought me thither..."
 weight: 40
 ---
 

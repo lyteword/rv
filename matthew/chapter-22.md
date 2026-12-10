@@ -1,8 +1,7 @@
 ---
-title: "Matthew 22 RV | Read the Bible Online"
+title: "Matthew 22"
 linkTitle: "22"
-description: >
-  Read Matthew 22 Online | And Jesus answered and spake again in parables unto them, saying...
+description: "Matthew 22 (RV): And Jesus answered and spake again in parables unto them, saying..."
 weight: 22
 ---
 

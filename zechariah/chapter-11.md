@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 11 RV | Read the Bible Online"
+title: "Zechariah 11"
 linkTitle: "11"
-description: >
-  Read Zechariah 11 Online | Open thy doors, O Lebanon, that the fire may devour thy cedars...
+description: "Zechariah 11 (RV): Open thy doors, O Lebanon, that the fire may devour thy cedars..."
 weight: 11
 ---
 

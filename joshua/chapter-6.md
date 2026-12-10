@@ -1,8 +1,7 @@
 ---
-title: "Joshua 6 RV | Read the Bible Online"
+title: "Joshua 6"
 linkTitle: "6"
-description: >
-  Read Joshua 6 Online | (NOW Jericho was straitly shut up because of the children of Israel: none went out, and none came in....
+description: "Joshua 6 (RV): (NOW Jericho was straitly shut up because of the children of Israel: none went out, and none came in..."
 weight: 6
 ---
 

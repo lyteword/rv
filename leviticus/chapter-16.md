@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 16 RV | Read the Bible Online"
+title: "Leviticus 16"
 linkTitle: "16"
-description: >
-  Read Leviticus 16 Online | And the LORD spake unto Moses, after the death of the two sons of Aaron, when they drew near before the LORD, and died...
+description: "Leviticus 16 (RV): And the LORD spake unto Moses, after the death of the two sons of Aaron, when they drew near before the LORD, and died..."
 weight: 16
 ---
 

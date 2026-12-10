@@ -1,8 +1,7 @@
 ---
-title: "Revelation 20 RV | Read the Bible Online"
+title: "Revelation 20"
 linkTitle: "20"
-description: >
-  Read Revelation 20 Online | And I saw an angel coming down out of heaven, having the key of the abyss and a great chain in his hand...
+description: "Revelation 20 (RV): And I saw an angel coming down out of heaven, having the key of the abyss and a great chain in his hand..."
 weight: 20
 ---
 

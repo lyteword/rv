@@ -1,8 +1,7 @@
 ---
-title: "Revelation 19 RV | Read the Bible Online"
+title: "Revelation 19"
 linkTitle: "19"
-description: >
-  Read Revelation 19 Online | After these things I heard as it were a great voice of a great multitude in heaven, saying, Hallelujah; Salvation, and glory, and power, belong to our God...
+description: "Revelation 19 (RV): After these things I heard as it were a great voice of a great multitude in heaven, saying, Hallelujah; Salvation, and glory, and power, belong to our God..."
 weight: 19
 ---
 

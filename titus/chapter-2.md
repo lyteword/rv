@@ -1,8 +1,7 @@
 ---
-title: "Titus 2 RV | Read the Bible Online"
+title: "Titus 2"
 linkTitle: "2"
-description: >
-  Read Titus 2 Online | But speak thou the things which befit the sound doctrine...
+description: "Titus 2 (RV): But speak thou the things which befit the sound doctrine..."
 weight: 2
 ---
 

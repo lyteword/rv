@@ -1,8 +1,7 @@
 ---
-title: "Acts 12 RV | Read the Bible Online"
+title: "Acts 12"
 linkTitle: "12"
-description: >
-  Read Acts 12 Online | Now about that time Herod the king put forth his hands to afflict certain of the church...
+description: "Acts 12 (RV): Now about that time Herod the king put forth his hands to afflict certain of the church..."
 weight: 12
 ---
 

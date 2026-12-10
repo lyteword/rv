@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 3 RV | Read the Bible Online"
+title: "Hebrews 3"
 linkTitle: "3"
-description: >
-  Read Hebrews 3 Online | Wherefore, holy brethren, partakers of a heavenly calling, consider the Apostle and High Priest of our confession, even Jesus...
+description: "Hebrews 3 (RV): Wherefore, holy brethren, partakers of a heavenly calling, consider the Apostle and High Priest of our confession, even Jesus..."
 weight: 3
 ---
 

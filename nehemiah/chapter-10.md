@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 10 RV | Read the Bible Online"
+title: "Nehemiah 10"
 linkTitle: "10"
-description: >
-  Read Nehemiah 10 Online | Now those that sealed were, Nehemiah the Tirshatha, the son of Hacaliah, and Zedekiah...
+description: "Nehemiah 10 (RV): Now those that sealed were, Nehemiah the Tirshatha, the son of Hacaliah, and Zedekiah..."
 weight: 10
 ---
 

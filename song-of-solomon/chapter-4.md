@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 4 RV | Read the Bible Online"
+title: "Song of Solomon 4"
 linkTitle: "4"
-description: >
-  Read Song Of Solomon 4 Online | Behold, thou art fair, my love; behold, thou art fair; thine eyes are as doves behind thy veil: thy hair is as a flock of goats, that lie along the side of mount Gilead...
+description: "Song of Solomon 4 (RV): Behold, thou art fair, my love; behold, thou art fair; thine eyes are as doves behind thy veil: thy hair is as a flock of goats, that lie along the side of mount Gilead..."
 weight: 4
 ---
 

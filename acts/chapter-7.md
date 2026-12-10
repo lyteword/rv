@@ -1,8 +1,7 @@
 ---
-title: "Acts 7 RV | Read the Bible Online"
+title: "Acts 7"
 linkTitle: "7"
-description: >
-  Read Acts 7 Online | And the high priest said, Are these things so...
+description: "Acts 7 (RV): And the high priest said, Are these things so..."
 weight: 7
 ---
 

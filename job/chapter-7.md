@@ -1,8 +1,7 @@
 ---
-title: "Job 7 RV | Read the Bible Online"
+title: "Job 7"
 linkTitle: "7"
-description: >
-  Read Job 7 Online | Is there not a warfare to man upon earth? and are not his days like the days of an hireling...
+description: "Job 7 (RV): Is there not a warfare to man upon earth? and are not his days like the days of an hireling..."
 weight: 7
 ---
 

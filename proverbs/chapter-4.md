@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 4 RV | Read the Bible Online"
+title: "Proverbs 4"
 linkTitle: "4"
-description: >
-  Read Proverbs 4 Online | Hear, my sons, the instruction of a father, and attend to know understanding...
+description: "Proverbs 4 (RV): Hear, my sons, the instruction of a father, and attend to know understanding..."
 weight: 4
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Galatians 5 RV | Read the Bible Online"
+title: "Galatians 5"
 linkTitle: "5"
-description: >
-  Read Galatians 5 Online | With freedom did Christ set us free: stand fast therefore, and be not entangled again in a yoke of bondage...
+description: "Galatians 5 (RV): With freedom did Christ set us free: stand fast therefore, and be not entangled again in a yoke of bondage..."
 weight: 5
 ---
 

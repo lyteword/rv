@@ -1,8 +1,7 @@
 ---
-title: "Exodus 25 RV | Read the Bible Online"
+title: "Exodus 25"
 linkTitle: "25"
-description: >
-  Read Exodus 25 Online | And the LORD spake unto Moses, saying...
+description: "Exodus 25 (RV): And the LORD spake unto Moses, saying..."
 weight: 25
 ---
 
