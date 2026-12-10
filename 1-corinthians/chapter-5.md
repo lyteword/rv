@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 5 RV | Read the Bible Online"
+title: "1 Corinthians 5"
 linkTitle: "5"
-description: >
-  Read 1 Corinthians 5 Online | It is actually reported that there is fornication among you, and such fornication as is not even among the Gentiles, that one of you hath his father’s wife...
+description: "1 Corinthians 5 (RV): It is actually reported that there is fornication among you, and such fornication as is not even among the Gentiles, that one of you hath his father’s wife..."
 weight: 5
 ---
 

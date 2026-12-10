@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 4 RV | Read the Bible Online"
+title: "1 Corinthians 4"
 linkTitle: "4"
-description: >
-  Read 1 Corinthians 4 Online | Let a man so account of us, as of ministers of Christ, and stewards of the mysteries of God...
+description: "1 Corinthians 4 (RV): Let a man so account of us, as of ministers of Christ, and stewards of the mysteries of God..."
 weight: 4
 ---
 

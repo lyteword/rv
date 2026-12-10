@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 16 RV | Read the Bible Online"
+title: "1 Corinthians 16"
 linkTitle: "16"
-description: >
-  Read 1 Corinthians 16 Online | Now concerning the collection for the saints, as I gave order to the churches of Galatia, so also do ye...
+description: "1 Corinthians 16 (RV): Now concerning the collection for the saints, as I gave order to the churches of Galatia, so also do ye..."
 weight: 16
 ---
 
