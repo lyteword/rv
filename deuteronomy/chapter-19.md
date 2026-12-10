@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 19 RV | Read the Bible Online"
+title: "Deuteronomy 19"
 linkTitle: "19"
-description: >
-  Read Deuteronomy 19 Online | When the LORD thy God shall cut off the nations, whose land the LORD thy God giveth thee, and thou succeedest them, and dwellest in their cities, and in their houses...
+description: "Deuteronomy 19 (RV): When the LORD thy God shall cut off the nations, whose land the LORD thy God giveth thee, and thou succeedest them, and dwellest in their cities, and in their houses..."
 weight: 19
 ---
 

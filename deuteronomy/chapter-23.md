@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 23 RV | Read the Bible Online"
+title: "Deuteronomy 23"
 linkTitle: "23"
-description: >
-  Read Deuteronomy 23 Online | He that is wounded in the stones, or hath his privy member cut off, shall not enter into the assembly of the LORD...
+description: "Deuteronomy 23 (RV): He that is wounded in the stones, or hath his privy member cut off, shall not enter into the assembly of the LORD..."
 weight: 23
 ---
 

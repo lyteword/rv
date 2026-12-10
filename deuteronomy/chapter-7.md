@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 7 RV | Read the Bible Online"
+title: "Deuteronomy 7"
 linkTitle: "7"
-description: >
-  Read Deuteronomy 7 Online | When the LORD thy God shall bring thee into the land whither thou goest to possess it, and shall cast out many nations before thee, the Hittite, and the Girgashite, and the Amorite, and the Canaanite, and the Perizzite, and the Hivite, and the Jebusite, seven nations greater and mightier than thou...
+description: "Deuteronomy 7 (RV): When the LORD thy God shall bring thee into the land whither thou goest to possess it, and shall cast out many nations before thee, the Hittite, and the Girgashite, and the Amorite, and the Canaanite, and the Perizzite, and the Hivite, and the Jebusite, seven nations greater and mightier than thou..."
 weight: 7
 ---
 
