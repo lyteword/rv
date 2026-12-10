@@ -1,8 +1,7 @@
 ---
-title: "Matthew 7 RV | Read the Bible Online"
+title: "Matthew 7"
 linkTitle: "7"
-description: >
-  Read Matthew 7 Online | Judge not, that ye be not judged...
+description: "Matthew 7 (RV): Judge not, that ye be not judged..."
 weight: 7
 ---
 

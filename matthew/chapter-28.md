@@ -1,8 +1,7 @@
 ---
-title: "Matthew 28 RV | Read the Bible Online"
+title: "Matthew 28"
 linkTitle: "28"
-description: >
-  Read Matthew 28 Online | Now late on the sabbath day, as it began to dawn toward the first day of the week, came Mary Magdalene and the other Mary to see the sepulchre...
+description: "Matthew 28 (RV): Now late on the sabbath day, as it began to dawn toward the first day of the week, came Mary Magdalene and the other Mary to see the sepulchre..."
 weight: 28
 ---
 

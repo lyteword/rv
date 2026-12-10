@@ -1,8 +1,7 @@
 ---
-title: "Matthew 21 RV | Read the Bible Online"
+title: "Matthew 21"
 linkTitle: "21"
-description: >
-  Read Matthew 21 Online | And when they drew nigh unto Jerusalem, and came unto Bethphage, unto the mount of Olives, then Jesus sent two disciples...
+description: "Matthew 21 (RV): And when they drew nigh unto Jerusalem, and came unto Bethphage, unto the mount of Olives, then Jesus sent two disciples..."
 weight: 21
 ---
 

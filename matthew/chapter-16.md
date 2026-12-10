@@ -1,8 +1,7 @@
 ---
-title: "Matthew 16 RV | Read the Bible Online"
+title: "Matthew 16"
 linkTitle: "16"
-description: >
-  Read Matthew 16 Online | And the Pharisees and Sadducees came, and tempting him asked him to shew them a sign from heaven...
+description: "Matthew 16 (RV): And the Pharisees and Sadducees came, and tempting him asked him to shew them a sign from heaven..."
 weight: 16
 ---
 

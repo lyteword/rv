@@ -1,8 +1,7 @@
 ---
-title: "Matthew 3 RV | Read the Bible Online"
+title: "Matthew 3"
 linkTitle: "3"
-description: >
-  Read Matthew 3 Online | And in those days cometh John the Baptist, preaching in the wilderness of Judaea...
+description: "Matthew 3 (RV): And in those days cometh John the Baptist, preaching in the wilderness of Judaea..."
 weight: 3
 ---
 

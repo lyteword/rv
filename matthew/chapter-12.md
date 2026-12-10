@@ -1,8 +1,7 @@
 ---
-title: "Matthew 12 RV | Read the Bible Online"
+title: "Matthew 12"
 linkTitle: "12"
-description: >
-  Read Matthew 12 Online | At that season Jesus went on the sabbath day through the cornfields; and his disciples were an hungred, and began to pluck ears of corn, and to eat...
+description: "Matthew 12 (RV): At that season Jesus went on the sabbath day through the cornfields; and his disciples were an hungred, and began to pluck ears of corn, and to eat..."
 weight: 12
 ---
 

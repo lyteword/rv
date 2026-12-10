@@ -1,8 +1,7 @@
 ---
-title: "Matthew 13 RV | Read the Bible Online"
+title: "Matthew 13"
 linkTitle: "13"
-description: >
-  Read Matthew 13 Online | On that day went Jesus out of the house, and sat by the sea side...
+description: "Matthew 13 (RV): On that day went Jesus out of the house, and sat by the sea side..."
 weight: 13
 ---
 

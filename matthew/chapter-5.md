@@ -1,8 +1,7 @@
 ---
-title: "Matthew 5 RV | Read the Bible Online"
+title: "Matthew 5"
 linkTitle: "5"
-description: >
-  Read Matthew 5 Online | And seeing the multitudes, he went up into the mountain: and when he had sat down, his disciples came unto him...
+description: "Matthew 5 (RV): And seeing the multitudes, he went up into the mountain: and when he had sat down, his disciples came unto him..."
 weight: 5
 ---
 
