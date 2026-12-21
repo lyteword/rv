@@ -63,3 +63,6 @@ weight: 28
 
 **²⁸** Be it known therefore unto you, that this salvation of God is sent unto the Gentiles: they will also hear. 
 
+**³⁰** And he abode two whole years in his own hired dwelling, and received all that went in unto him,
+
+**³¹** preaching the kingdom of God, and teaching the things concerning the Lord Jesus Christ with all boldness, none forbidding him.
