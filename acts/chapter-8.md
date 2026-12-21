@@ -79,4 +79,8 @@ weight: 8
 
 **³⁶** And as they went on the way, they came unto a certain water; and the eunuch saith, Behold, here is water; what doth hinder me to be baptized? 
 
+**³⁸** And he commanded the chariot to stand still: and they both went down into the water, both Philip and the eunuch; and he baptized him.
 
+**³⁹** And when they came up out of the water, the Spirit of the Lord caught away Philip; and the eunuch saw him no more, for he went on his way rejoicing.
+
+**⁴⁰** But Philip was found at Azotus: and passing through he preached the gospel to all the cities, till he came to Caesarea.
