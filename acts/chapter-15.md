@@ -73,4 +73,16 @@ weight: 15
 
 **³³** And after they had spent some time there, they were dismissed in peace from the brethren unto those that had sent them forth. 
 
+**³⁵** But Paul and Barnabas tarried in Antioch, teaching and preaching the word of the Lord, with many others also.
 
+**³⁶** And after some days Paul said unto Barnabas, Let us return now and visit the brethren in every city wherein we proclaimed the word of the Lord, and see how they fare.
+
+**³⁷** And Barnabas was minded to take with them John also, who was called Mark.
+
+**³⁸** But Paul thought not good to take with them him who withdrew from them from Pamphylia, and went not with them to the work.
+
+**³⁹** And there arose a sharp contention, so that they parted asunder one from the other, and Barnabas took Mark with him, and sailed away unto Cyprus;
+
+**⁴⁰** but Paul chose Silas, and went forth, being commended by the brethren to the grace of the Lord.
+
+**⁴¹** And he went through Syria and Cilicia, confirming the churches.
