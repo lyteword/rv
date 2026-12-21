@@ -93,4 +93,12 @@ weight: 9
 
 **⁴³** And if thy hand cause thee to stumble, cut it off: it is good for thee to enter into life maimed, rather than having thy two hands to go into hell, into the unquenchable fire. 
 
+**⁴⁵** And if thy foot cause thee to stumble, cut it off: it is good for thee to enter into life halt, rather than having thy two feet to be cast into hell.
 
+**⁴⁷** And if thine eye cause thee to stumble, cast it out: it is good for thee to enter into the kingdom of God with one eye, rather than having two eyes to be cast into hell;
+
+**⁴⁸** where their worm dieth not, and the fire is not quenched.
+
+**⁴⁹** For every one shall be salted with fire.
+
+**⁵⁰** Salt is good: but if the salt have lost its saltness, wherewith will ye season it? Have salt in yourselves, and be at peace one with another.
