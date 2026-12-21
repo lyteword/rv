@@ -57,4 +57,16 @@ weight: 11
 
 **²⁵** And whensoever ye stand praying, forgive, if ye have aught against any one; that your Father also which is in heaven may forgive you your trespasses. 
 
+**²⁷** And they come again to Jerusalem: and as he was walking in the temple, there come to him the chief priests, and the scribes, and the elders;
 
+**²⁸** and they said unto him, By what authority doest thou these things? or who gave thee this authority to do these things?
+
+**²⁹** And Jesus said unto them, I will ask of you one question, and answer me, and I will tell you by what authority I do these things.
+
+**³⁰** The baptism of John, was it from heaven, or from men? answer me.
+
+**³¹** And they reasoned with themselves, saying, If we shall say, From heaven; he will say, Why then did ye not believe him?
+
+**³²** But should we say, From men—they feared the people: for all verily held John to be a prophet.
+
+**³³** And they answered Jesus and say, We know not. And Jesus saith unto them, Neither tell I you by what authority I do these things.
