@@ -47,4 +47,14 @@ weight: 17
 
 **²⁰** And he saith unto them, Because of your little faith: for verily I say unto you, If ye have faith as a grain of mustard seed, ye shall say unto this mountain, Remove hence to yonder place; and it shall remove; and nothing shall be impossible unto you. 
 
+**²²** And while they abode in Galilee, Jesus said unto them, The Son of man shall be delivered up into the hands of men;
 
+**²³** and they shall kill him, and the third day he shall be raised up. And they were exceeding sorry.
+
+**²⁴** And when they were come to Capernaum, they that received the half-shekel came to Peter, and said, Doth not your master pay the half-shekel?
+
+**²⁵** He saith, Yea. And when he came into the house, Jesus spake first to him, saying, What thinkest thou, Simon? the kings of the earth, from whom do they receive toll or tribute? from their sons, or from strangers?
+
+**²⁶** And when he said, From strangers, Jesus said unto him, Therefore the sons are free.
+
+**²⁷** But, lest we cause them to stumble, go thou to the sea, and cast a hook, and take up the fish that first cometh up; and when thou hast opened his mouth, thou shalt find a shekel: that take, and give unto them for me and thee.
