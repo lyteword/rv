@@ -53,3 +53,8 @@ weight: 16
 
 **²³** Gaius my host, and of the whole church, saluteth you. Erastus the treasurer of the city saluteth you, and Quartus the brother. 
 
+**²⁵** Now to him that is able to stablish you according to my gospel and the preaching of Jesus Christ, according to the revelation of the mystery which hath been kept in silence through times eternal,
+
+**²⁶** but now is manifested, and by the scriptures of the prophets, according to the commandment of the eternal God, is made known unto all the nations unto obedience of faith;
+
+**²⁷** to the only wise God, through Jesus Christ, to whom be the glory for ever. Amen.
