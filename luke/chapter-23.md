@@ -39,4 +39,80 @@ weight: 23
 
 **¹⁶** I will therefore chastise him, and release him. 
 
+**¹⁸** But they cried out all together, saying, Away with this man, and release unto us Barabbas:
 
+**¹⁹** one who for a certain insurrection made in the city, and for murder, was cast into prison.
+
+**²⁰** And Pilate spake unto them again, desiring to release Jesus;
+
+**²¹** but they shouted, saying, Crucify, crucify him.
+
+**²²** And he said unto them the third time, Why, what evil hath this man done? I have found no cause of death in him: I will therefore chastise him and release him.
+
+**²³** But they were instant with loud voices, asking that he might be crucified. And their voices prevailed.
+
+**²⁴** And Pilate gave sentence that what they asked for should be done.
+
+**²⁵** And he released him that for insurrection and murder had been cast into prison, whom they asked for; but Jesus he delivered up to their will.
+
+**²⁶** And when they led him away, they laid hold upon one Simon of Cyrene, coming from the country, and laid on him the cross, to bear it after Jesus.
+
+**²⁷** And there followed him a great multitude of the people, and of women who bewailed and lamented him.
+
+**²⁸** But Jesus turning unto them said, Daughters of Jerusalem, weep not for me, but weep for yourselves, and for your children.
+
+**²⁹** For behold, the days are coming, in which they shall say, Blessed are the barren, and the wombs that never bare, and the breasts that never gave suck.
+
+**³⁰** Then shall they begin to say to the mountains, Fall on us; and to the hills, Cover us.
+
+**³¹** For if they do these things in the green tree, what shall be done in the dry?
+
+**³²** And there were also two others, malefactors, led with him to be put to death.
+
+**³³** And when they came unto the place which is called The skull, there they crucified him, and the malefactors, one on the right hand and the other on the left.
+
+**³⁴** And Jesus said, Father, forgive them; for they know not what they do. And parting his garments among them, they cast lots.
+
+**³⁵** And the people stood beholding. And the rulers also scoffed at him, saying, He saved others; let him save himself, if this is the Christ of God, his chosen.
+
+**³⁶** And the soldiers also mocked him, coming to him, offering him vinegar,
+
+**³⁷** and saying, If thou art the King of the Jews, save thyself.
+
+**³⁸** And there was also a superscription over him, THIS IS THE KING OF THE JEWS.
+
+**³⁹** And one of the malefactors which were hanged railed on him, saying, Art not thou the Christ? save thyself and us.
+
+**⁴⁰** But the other answered, and rebuking him said, Dost thou not even fear God, seeing thou art in the same condemnation?
+
+**⁴¹** And we indeed justly; for we receive the due reward of our deeds: but this man hath done nothing amiss.
+
+**⁴²** And he said, Jesus, remember me when thou comest in thy kingdom.
+
+**⁴³** And he said unto him, Verily I say unto thee, Today shalt thou be with me in Paradise.
+
+**⁴⁴** And it was now about the sixth hour, and a darkness came over the whole land until the ninth hour,
+
+**⁴⁵** the sun’s light failing: and the veil of the temple was rent in the midst.
+
+**⁴⁶** And when Jesus had cried with a loud voice, he said, Father, into thy hands I commend my spirit: and having said this, he gave up the ghost.
+
+**⁴⁷** And when the centurion saw what was done, he glorified God, saying, Certainly this was a righteous man.
+
+**⁴⁸** And all the multitudes that came together to this sight, when they beheld the things that were done, returned smiting their breasts.
+
+**⁴⁹** And all his acquaintance, and the women that followed with him from Galilee, stood afar off, seeing these things.
+
+**⁵⁰** And behold, a man named Joseph, who was a councillor, a good man and a righteous
+
+**⁵¹** (he had not consented to their counsel and deed), a man of Arimathaea, a city of the Jews, who was looking for the kingdom of God:
+
+**⁵²** this man went to Pilate, and asked for the body of Jesus.
+
+**⁵³** And he took it down, and wrapped it in a linen cloth, and laid him in a tomb that was hewn in stone, where never man had yet lain.
+
+**⁵⁴** And it was the day of the Preparation, and the sabbath drew on.
+
+**⁵⁵** And the women, which had come with him out of Galilee, followed after, and beheld the tomb, and how his body was laid.
+
+**⁵⁶** And they returned, and prepared spices and ointments. And on the sabbath they rested according to the commandment.
