@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical work using these metadata."
+type: dataset
+title: "The Holy Bible: Revised Version (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/rv"
+url: "https://github.com/lyteword/rv"
+license: CC0-1.0
+keywords:
+  - bible
+  - scripture
+  - revised-version
+  - english-revised-version
+  - rv
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "The Holy Bible, Containing the Old and New Testaments, Translated out of the Original Tongues: Being the Version Set Forth A.D. 1611 Compared with the Most Ancient Authorities and Revised"
+    authors:
+      - name: "Convocation of Canterbury Revision Committee"
+    year: 1885
+    publisher:
+      name: "Oxford University Press and Cambridge University Press"
+      city: "Oxford"
+    notes: "New Testament published 1881, Old Testament published 1885, Apocrypha published 1895 (jointly by Oxford University Press and Cambridge University Press). Also known as the English Revised Version (ERV). This repository contains the 66-book Protestant canon without the Apocrypha."
+  - type: data
+    title: "Revised Version with Apocrypha (1895) (eng-rv)"
+    authors:
+      - name: "Convocation of Canterbury Revision Committee"
+    publisher:
+      name: "eBible.org"
+    url: "https://ebible.org/details.php?id=eng-rv"
+    notes: "Derived from eBible.org USFM, VPL/SQL, and plain-text distributions (66-book Protestant canon only)."
